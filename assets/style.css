@@ -266,3 +266,16 @@ body.pdp .detail-head h3{font-size:clamp(26px,4vw,40px)}
 .rel-card .rc-name{font-size:15px;font-weight:700}
 .rel-card .rc-meta{display:flex;justify-content:space-between;margin-top:6px;font-size:12px;color:var(--txt3)}
 .rel-card .rc-meta b{color:var(--gold-bright);font-weight:700;font-size:13px}
+
+/* ============ v8: bigger images, cleaner cards ============ */
+.card .badge-code{display:none}
+.badge-video{font-size:0;width:44px;height:44px;border-radius:999px;background:linear-gradient(135deg,var(--gold),var(--gold2));border:none;box-shadow:0 10px 24px rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:0}
+.badge-video .play{background:transparent;width:auto;height:auto;box-shadow:none}
+.badge-video .play svg{width:18px;height:18px}
+@media(max-width:899px){
+  .wrap{padding:0 12px}
+  .grid{gap:8px}
+  .grid .card-img{aspect-ratio:1/1}
+  .badge-video{width:38px;height:38px}
+  .badge-video .play svg{width:15px;height:15px}
+}
