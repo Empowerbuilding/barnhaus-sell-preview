@@ -113,8 +113,8 @@ h2 .accent{color:var(--gold-bright)}
 .card-body{padding:16px;display:flex;flex-direction:column;gap:12px;flex:1}
 @media(min-width:640px){.card-body{padding:20px 22px 22px;gap:14px}}
 .card-title{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.card-title h3{font-size:18px;font-weight:700;letter-spacing:-.01em}
-@media(min-width:640px){.card-title h3{font-size:20px}}
+.card-title h3{font-size:18px;font-weight:700;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(min-width:640px){.card-title h3{font-size:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 .style-tag{font-size:11px;font-weight:600;color:var(--gold-bright);background:rgba(184,134,11,.12);border:1px solid rgba(184,134,11,.3);padding:4px 10px;border-radius:999px;white-space:nowrap}
 .card-arch{font-size:12.5px;color:#ADADAD;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 @media(min-width:640px){.card-arch{font-size:13.5px}}
@@ -327,7 +327,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
         <div class="card-body">
           <div class="card-title">
             <h3>The Copper Ridge</h3>
-            <span class="style-tag">Modern Ranch Barndominiu</span>
+            <span class="style-tag">Modern Ranch</span>
           </div>
           <p class="card-arch">Single-Story Luxury Modern Ranch Barndominium w/ Vaulted Clerestory Great Room, Executive Office, Walk-In…</p>
           <div class="specs">
@@ -363,7 +363,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
             <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg><b>3,371</b><span>SF Living</span></div>
             <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg><b>3</b><span>Beds</span></div>
             <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6 6.5 3.5a1.7 1.7 0 0 0-2.4 0L3 4.6a1.7 1.7 0 0 0 0 2.4L5.5 9.5"/><path d="M15 6l2.5-2.5a1.7 1.7 0 0 1 2.4 0l1.1 1.1a1.7 1.7 0 0 1 0 2.4L18.5 9.5"/><path d="m9 15-2.5 2.5a1.7 1.7 0 0 1-2.4 0L3 16.4"/><path d="M15 15l2.5 2.5a1.7 1.7 0 0 0 2.4 0l1.1-1.1"/><path d="M2 12h20"/></svg><b>3.5</b><span>Baths</span></div>
-            <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14v-5l-2-5H7l-2 5z"/><path d="M4 12h16"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><b>938</b><span>SF Garage</span></div>
+            <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14v-5l-2-5H7l-2 5z"/><path d="M4 12h16"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><b>3-Car</b><span>Garage</span></div>
           </div>
           <div class="price-row">
             <div class="price-main"><b>$99</b><span>Study Set · instant download</span></div>
@@ -537,7 +537,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
             <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg><b>4,186</b><span>SF Living</span></div>
             <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg><b>4</b><span>Beds</span></div>
             <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6 6.5 3.5a1.7 1.7 0 0 0-2.4 0L3 4.6a1.7 1.7 0 0 0 0 2.4L5.5 9.5"/><path d="M15 6l2.5-2.5a1.7 1.7 0 0 1 2.4 0l1.1 1.1a1.7 1.7 0 0 1 0 2.4L18.5 9.5"/><path d="m9 15-2.5 2.5a1.7 1.7 0 0 1-2.4 0L3 16.4"/><path d="M15 15l2.5 2.5a1.7 1.7 0 0 0 2.4 0l1.1-1.1"/><path d="M2 12h20"/></svg><b>4.5</b><span>Baths</span></div>
-            <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14v-5l-2-5H7l-2 5z"/><path d="M4 12h16"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><b>915</b><span>SF Garage</span></div>
+            <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14v-5l-2-5H7l-2 5z"/><path d="M4 12h16"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><b>3-Car</b><span>Garage</span></div>
           </div>
           <div class="price-row">
             <div class="price-main"><b>$99</b><span>Study Set · instant download</span></div>
@@ -588,7 +588,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
         <div class="card-body">
           <div class="card-title">
             <h3>The Crestview</h3>
-            <span class="style-tag">Gambrel Barndominium</span>
+            <span class="style-tag">Gambrel</span>
           </div>
           <p class="card-arch">Two-Story Gambrel Luxury Toy-Barn / Shouse Barndominium w/ 2,420 SF 4-Way Drive-Through RV & Auto Shop,…</p>
           <div class="specs">
@@ -617,7 +617,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
         <div class="card-body">
           <div class="card-title">
             <h3>The Cypress Creek</h3>
-            <span class="style-tag">Texas Hill Country Moder</span>
+            <span class="style-tag">Texas Hill Country…</span>
           </div>
           <p class="card-arch">Single-Story Texas Hill Country Modern Custom Home / Stucco & Stone Estate w/ Split 4-Bedroom + Dedicated…</p>
           <div class="specs">
@@ -646,7 +646,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
         <div class="card-body">
           <div class="card-title">
             <h3>The Highland</h3>
-            <span class="style-tag">Modern Barndominium</span>
+            <span class="style-tag">Modern</span>
           </div>
           <p class="card-arch">Two-Story Modern Luxury Barndominium & Collector Shop-House Estate w/ 45-Degree Angled Shed-Roof Residential…</p>
           <div class="specs">
@@ -675,7 +675,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
         <div class="card-body">
           <div class="card-title">
             <h3>The Ironwood</h3>
-            <span class="style-tag">Modern Contemporary Ranc</span>
+            <span class="style-tag">Modern Contemporary…</span>
           </div>
           <p class="card-arch">Single-Story Modern Luxury Contemporary Ranch & Collector RV Garage Estate w/ Raised Clerestory Monitor Great…</p>
           <div class="specs">
@@ -740,7 +740,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
             <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg><b>3,085</b><span>SF Living</span></div>
             <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg><b>3</b><span>Beds</span></div>
             <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6 6.5 3.5a1.7 1.7 0 0 0-2.4 0L3 4.6a1.7 1.7 0 0 0 0 2.4L5.5 9.5"/><path d="M15 6l2.5-2.5a1.7 1.7 0 0 1 2.4 0l1.1 1.1a1.7 1.7 0 0 1 0 2.4L18.5 9.5"/><path d="m9 15-2.5 2.5a1.7 1.7 0 0 1-2.4 0L3 16.4"/><path d="M15 15l2.5 2.5a1.7 1.7 0 0 0 2.4 0l1.1-1.1"/><path d="M2 12h20"/></svg><b>3.5</b><span>Baths</span></div>
-            <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14v-5l-2-5H7l-2 5z"/><path d="M4 12h16"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><b>969</b><span>SF Garage</span></div>
+            <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14v-5l-2-5H7l-2 5z"/><path d="M4 12h16"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><b>3-Car</b><span>Garage</span></div>
           </div>
           <div class="price-row">
             <div class="price-main"><b>$99</b><span>Study Set · instant download</span></div>
@@ -791,7 +791,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
         <div class="card-body">
           <div class="card-title">
             <h3>The Pure Pastures</h3>
-            <span class="style-tag">Modern Barndominium</span>
+            <span class="style-tag">Modern</span>
           </div>
           <p class="card-arch">Single-Story Modern Pastoral Split-Shed Clerestory Barndominium w/ 4-Window Clerestory Monitor, 40.5'x19.6'…</p>
           <div class="specs">
@@ -820,7 +820,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
         <div class="card-body">
           <div class="card-title">
             <h3>The Saddleback</h3>
-            <span class="style-tag">Modern Ranch Barndominiu</span>
+            <span class="style-tag">Modern Ranch</span>
           </div>
           <p class="card-arch">Single-Story Modern Timber-and-Stone Ranch Barndominium w/ Honey-Cedar King-Post Timber Porch Trusses, 643 SF…</p>
           <div class="specs">
@@ -848,7 +848,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
   <div class="wrap">
     <div class="detail-head">
       <h3>The Copper Ridge</h3>
-      <span class="code">BH-CPR-3525 · Modern Ranch Barndominiu</span>
+      <span class="code">BH-CPR-3525 · Modern Ranch</span>
     </div>
     <div class="dcols">
       <div>
@@ -966,7 +966,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
           <li><span class="k">Stories</span><span class="v">1</span></li>
           <li><span class="k">Bedrooms</span><span class="v">3 (en-suite)</span></li>
           <li><span class="k">Bathrooms</span><span class="v">3.5</span></li>
-          <li><span class="k">Garage / carport</span><span class="v">938 · 938 SF</span></li>
+          <li><span class="k">Garage / carport</span><span class="v">3-Car · 938 SF</span></li>
           <li><span class="k">Porches &amp; decks</span><span class="v">639 SF</span></li>
           <li><span class="k">Total under roof</span><span class="v">4,948 SF</span></li>
           <li><span class="k">Footprint</span><span class="v">90'-3" x 93'-0"</span></li>
@@ -1442,7 +1442,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
           <li><span class="k">Stories</span><span class="v">1</span></li>
           <li><span class="k">Bedrooms</span><span class="v">4 (en-suite)</span></li>
           <li><span class="k">Bathrooms</span><span class="v">4.5</span></li>
-          <li><span class="k">Garage / carport</span><span class="v">915 · 915 SF</span></li>
+          <li><span class="k">Garage / carport</span><span class="v">3-Car · 915 SF</span></li>
           <li><span class="k">Porches &amp; decks</span><span class="v">1,649 SF</span></li>
           <li><span class="k">Total under roof</span><span class="v">6,750 SF</span></li>
           <li><span class="k">Footprint</span><span class="v">118'-2" x 68'-4"</span></li>
@@ -1564,7 +1564,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
   <div class="wrap">
     <div class="detail-head">
       <h3>The Crestview</h3>
-      <span class="code">BH-CRV-2616 · Gambrel Barndominium</span>
+      <span class="code">BH-CRV-2616 · Gambrel</span>
     </div>
     <div class="dcols">
       <div>
@@ -1648,7 +1648,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
   <div class="wrap">
     <div class="detail-head">
       <h3>The Cypress Creek</h3>
-      <span class="code">BH-CYC-2702 · Texas Hill Country Moder</span>
+      <span class="code">BH-CYC-2702 · Texas Hill Country…</span>
     </div>
     <div class="dcols">
       <div>
@@ -1728,7 +1728,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
   <div class="wrap">
     <div class="detail-head">
       <h3>The Highland</h3>
-      <span class="code">BH-HLD-3100 · Modern Barndominium</span>
+      <span class="code">BH-HLD-3100 · Modern</span>
     </div>
     <div class="dcols">
       <div>
@@ -1813,7 +1813,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
   <div class="wrap">
     <div class="detail-head">
       <h3>The Ironwood</h3>
-      <span class="code">BH-IRW-2564 · Modern Contemporary Ranc</span>
+      <span class="code">BH-IRW-2564 · Modern Contemporary…</span>
     </div>
     <div class="dcols">
       <div>
@@ -2018,7 +2018,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
           <li><span class="k">Stories</span><span class="v">1</span></li>
           <li><span class="k">Bedrooms</span><span class="v">3 (en-suite)</span></li>
           <li><span class="k">Bathrooms</span><span class="v">3.5</span></li>
-          <li><span class="k">Garage / carport</span><span class="v">969 · 969 SF</span></li>
+          <li><span class="k">Garage / carport</span><span class="v">3-Car · 969 SF</span></li>
           <li><span class="k">Porches &amp; decks</span><span class="v">885 SF</span></li>
           <li><span class="k">Total under roof</span><span class="v">4,939 SF</span></li>
           <li><span class="k">Footprint</span><span class="v">106'-4" x 67'-1"</span></li>
@@ -2144,7 +2144,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
   <div class="wrap">
     <div class="detail-head">
       <h3>The Pure Pastures</h3>
-      <span class="code">BH-PPA-2626 · Modern Barndominium</span>
+      <span class="code">BH-PPA-2626 · Modern</span>
     </div>
     <div class="dcols">
       <div>
@@ -2226,7 +2226,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
   <div class="wrap">
     <div class="detail-head">
       <h3>The Saddleback</h3>
-      <span class="code">BH-SDB-3141 · Modern Ranch Barndominiu</span>
+      <span class="code">BH-SDB-3141 · Modern Ranch</span>
     </div>
     <div class="dcols">
       <div>
