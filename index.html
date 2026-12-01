@@ -56,21 +56,18 @@ nav{position:fixed;top:8px;left:0;right:0;z-index:50;padding:0 4px}
 .mobile-menu a.active{color:var(--gold-bright)}
 
 /* ============ HERO ============ */
-.hero{background:radial-gradient(80% 60% at 70% 0%,rgba(184,134,11,.12),transparent 60%),linear-gradient(180deg,#141414 0%,var(--page) 100%);padding:128px 0 56px;position:relative}
-@media(min-width:640px){.hero{padding:150px 0 72px}}
+.hero{position:relative;padding:104px 0 48px;background:linear-gradient(180deg,#141414 0%,var(--page) 100%);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:url('assets/plans/copper-ridge/hero.webp') center 30%/cover no-repeat;opacity:.22}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 70% 20%,rgba(184,134,11,.16),transparent 70%);pointer-events:none}
+@media(min-width:640px){.hero{padding:132px 0 64px}}
+.hero .wrap{position:relative;z-index:1}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--gold-bright);text-transform:uppercase;margin-bottom:14px}
 .eyebrow::before{content:"";width:26px;height:2px;background:var(--gold)}
 h1{font-size:clamp(30px,5vw,54px);font-weight:800;line-height:1.08;letter-spacing:-.02em;max-width:760px}
 h1 .grad{background:linear-gradient(90deg,var(--gold-bright),#F5D061);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero-sub{margin-top:14px;font-size:15px;color:var(--txt2);max-width:600px}
-@media(min-width:640px){.hero-sub{font-size:18px;margin-top:18px}}
-.searchbar{margin-top:28px;display:flex;max-width:540px;background:#151515;border:1px solid var(--bdark);border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px rgba(184,134,11,0);transition:box-shadow .2s}
-.searchbar:focus-within{box-shadow:0 0 0 2px rgba(184,134,11,.5)}
-.searchbar svg{align-self:center;margin:0 0 0 14px;color:var(--txt3);flex-shrink:0}
-.searchbar input{flex:1;background:transparent;border:none;outline:none;color:#fff;font:inherit;font-size:14px;padding:13px 14px;min-width:0}
-.searchbar input::placeholder{color:var(--txt4)}
-.searchbar button{border:none;background:linear-gradient(90deg,var(--gold),var(--gold2));color:#fff;font:inherit;font-weight:600;font-size:14px;padding:13px 20px;cursor:pointer}
-.hero-chips{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+.hero-sub{margin-top:12px;font-size:14.5px;color:var(--txt2);max-width:560px}
+@media(min-width:640px){.hero-sub{font-size:18px;margin-top:16px}}
+.hero-chips{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px}
 .chip{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:500;color:var(--txt2);background:rgba(37,37,37,.9);border:1px solid var(--bdark);padding:6px 13px;border-radius:999px}
 .chip .dot{width:5px;height:5px;border-radius:50%;background:var(--gold-bright)}
 
@@ -98,6 +95,11 @@ h2 .accent{color:var(--gold-bright)}
 /* ============ CARDS ============ */
 .grid{display:grid;grid-template-columns:1fr;gap:20px}
 @media(min-width:900px){.grid{grid-template-columns:repeat(3,1fr);gap:24px}}
+@media(max-width:899px){
+  .grid{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:8px;margin:0 -16px;padding-left:16px;padding-right:16px}
+  .grid::-webkit-scrollbar{display:none}
+  .grid .card{min-width:85%;scroll-snap-align:start;max-width:85%}
+}
 .card{background:var(--card);border:1px solid var(--bdark2);border-radius:16px;overflow:hidden;box-shadow:0 4px 12px -2px rgba(0,0,0,.25);transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column}
 .card:hover{transform:translateY(-5px);box-shadow:0 25px 45px -12px rgba(0,0,0,.5);border-color:rgba(184,134,11,.5)}
 .card-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:#151515}
@@ -138,7 +140,7 @@ h2 .accent{color:var(--gold-bright)}
 @media(min-width:640px){.txtlink{flex:1;padding:12px 16px}}
 
 /* ============ DETAIL SECTIONS ============ */
-.detail{padding:48px 0;border-top:1px solid rgba(74,74,74,.25)}
+.detail{padding:48px 0;border-top:1px solid rgba(74,74,74,.25);scroll-margin-top:88px}
 .detail:nth-of-type(odd){background:var(--page2)}
 @media(min-width:640px){.detail{padding:60px 0}}
 .detail-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:22px}
@@ -181,7 +183,7 @@ h2 .accent{color:var(--gold-bright)}
 .trust svg{width:13px;height:13px;color:var(--gold)}
 
 /* ============ LADDER STRIP ============ */
-.how{margin-top:48px;padding:56px 0;border-top:1px solid rgba(74,74,74,.25)}
+.how{margin-top:48px;padding:56px 0;border-top:1px solid rgba(74,74,74,.25);scroll-margin-top:88px}
 @media(min-width:640px){.how{margin-top:56px;padding:64px 0}}
 .how .sec-sub{color:var(--txt3)}
 .steps{display:grid;grid-template-columns:1fr;gap:16px;margin-top:30px}
@@ -281,18 +283,13 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
   <div class="wrap">
     <span class="eyebrow">Steel-Frame Home Plans</span>
     <h1>The Barnhaus <span class="grad">Plan Catalog</span></h1>
-    <p class="hero-sub">Builder-ready steel-frame home plans, engineered and drawn from our live Revit models. Instant download, real pricing, and free AI customization on every design.</p>
-    <div class="searchbar">
-      <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-      <input type="text" placeholder="Search plans — beds, square feet, style, shop…" aria-label="Search plans">
-      <button type="button">Search</button>
-    </div>
+    <p class="hero-sub">Builder-ready steel-frame plans — instant download, real pricing, free AI customization.</p>
+    
     <div class="hero-chips">
       <span class="chip"><span class="dot"></span>18 flagship plans live</span>
       <span class="chip"><span class="dot"></span>Instant PDF download</span>
       <span class="chip"><span class="dot"></span>First AI customization free</span>
-      <span class="chip"><span class="dot"></span>Engineered for steel</span>
-    </div>
+          </div>
   </div>
 </header>
 
