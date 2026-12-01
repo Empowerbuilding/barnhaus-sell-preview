@@ -279,3 +279,16 @@ body.pdp .detail-head h3{font-size:clamp(26px,4vw,40px)}
   .badge-video{width:38px;height:38px}
   .badge-video .play svg{width:15px;height:15px}
 }
+
+/* ============ v9: whole house > side-by-side ============ */
+.badge-video .play svg{margin-left:2px}
+@media(max-width:899px){
+  .grid{grid-template-columns:1fr;gap:14px}
+  .grid .card-img{aspect-ratio:16/10}
+  .grid .card-title h3{font-size:16.5px}
+  .grid .spec b{font-size:12.5px}
+  .grid .spec span{font-size:9px}
+  .grid .price-main b{font-size:19px}
+  .grid .card-body{padding:12px 14px 14px;gap:10px}
+  .badge-video{width:42px;height:42px}
+}
