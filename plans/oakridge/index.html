@@ -48,7 +48,6 @@
   <div class="crumb"><a href="/">← All Plans</a><span class="sep">/</span><b>The Oakridge</b></div>
 </div>
 
-============ -->
 <section class="detail" id="oakridge">
   <div class="wrap">
     <div class="detail-head">
@@ -58,9 +57,10 @@
     <div class="dcols">
       <div>
         <div class="player">
-          <video preload="none" controls poster="/assets/plans/oakridge/hero.webp">
+          <video preload="none" poster="/assets/plans/oakridge/hero.webp">
             <source src="https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/Oakridge_FullHouse_Marketing_Enscape_v1.mp4" type="video/mp4">
           </video>
+          <div class="vplay"><div class="vbtn"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></div></div>
         </div>
         <div class="gallery">
           <img src="/assets/plans/oakridge/g01.webp" alt="Oakridge — view" class="zoomable" loading="lazy">
@@ -220,6 +220,13 @@ document.querySelectorAll('.zoomable').forEach(function(img){
 });
 lb.addEventListener('click', function(){ lb.classList.remove('open'); });
 
+
+document.querySelectorAll('.player').forEach(function(p){
+  var v = p.querySelector('video'), ov = p.querySelector('.vplay');
+  if(!v || !ov) return;
+  ov.addEventListener('click', function(){ v.controls = true; v.play(); ov.style.display = 'none'; });
+  v.addEventListener('play', function(){ ov.style.display = 'none'; });
+});
 </script>
 </body>
 </html>
