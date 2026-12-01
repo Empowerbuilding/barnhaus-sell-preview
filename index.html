@@ -4,247 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Plan Catalog | Barnhaus Steel Builders</title>
-<meta name="description" content="Browse builder-ready steel-frame home plans. Study sets and full construction sets, instantly downloadable. Customize any plan free with AI.">
-<link rel="icon" href="assets/logo.png">
+<meta name="description" content="Browse 18 builder-ready steel-frame home plans. Study sets from $99, full construction sets, instant download, free AI customization.">
+<link rel="icon" href="/assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{
-  --gold:#B8860B; --gold2:#966F09; --gold3:#8B5A00; --gold-bright:#DAA520;
-  --page:#1C1C1C; --page2:#202020; --card:#252525; --card2:#2A2A2A;
-  --bdark:rgba(74,74,74,.5); --bdark2:rgba(74,74,74,.35);
-  --txt:#F5F5F5; --txt2:#D1D5DB; --txt3:#A0A0A0; --txt4:#737373;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:'Inter',ui-sans-serif,system-ui,sans-serif;background:var(--page);color:var(--txt);line-height:1.5;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%}
-a{text-decoration:none;color:inherit}
-.wrap{max-width:1200px;margin:0 auto;padding:0 16px}
-@media(min-width:640px){.wrap{padding:0 24px}}
-
-/* ============ NAV (cloned from main site) ============ */
-nav{position:fixed;top:8px;left:0;right:0;z-index:50;padding:0 4px}
-@media(min-width:640px){nav{padding:0 8px}}
-@media(min-width:1024px){nav{padding:0 12px}}
-.nav-inner{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:16px;border:1px solid rgba(31,41,55,.5);box-shadow:0 25px 50px -12px rgba(0,0,0,.5)}
-.nav-row{padding:8px 16px;display:flex;justify-content:space-between;align-items:center}
-@media(min-width:640px){.nav-row{padding:8px 24px}}
-@media(min-width:1024px){.nav-row{padding:8px 40px}}
-.nav-logo{display:flex;align-items:center;gap:12px}
-.nav-logo img{height:32px;width:auto}
-@media(min-width:640px){.nav-logo img{height:40px}}
-.nav-links{display:none;align-items:center;gap:32px}
-@media(min-width:768px){.nav-links{display:flex}}
-.nav-links a{color:var(--txt2);font-weight:500;font-size:15px;transition:color .15s}
-.nav-links a:hover{color:#fff}
-.nav-links a.active{color:var(--gold-bright)}
-.nav-cta{display:none;align-items:center;gap:12px}
-@media(min-width:768px){.nav-cta{display:flex}}
-.btn-outline-dark{padding:8px 16px;color:var(--txt2);font-weight:500;font-size:15px;border:1px solid #4B5563;border-radius:8px;transition:.15s}
-.btn-outline-dark:hover{color:#fff;border-color:#6B7280}
-.btn-gold{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 20px;background:linear-gradient(90deg,var(--gold),var(--gold2));color:#fff;font-weight:600;font-size:15px;border-radius:10px;box-shadow:0 10px 15px -3px rgba(0,0,0,.3);transition:all .2s;cursor:pointer;border:none}
-.btn-gold:hover{background:linear-gradient(90deg,var(--gold2),var(--gold3));transform:scale(1.02)}
-.burger{display:block;background:none;border:none;color:#fff;cursor:pointer;padding:8px;border-radius:8px}
-.burger:hover{color:var(--gold);background:rgba(31,41,55,.5)}
-@media(min-width:768px){.burger{display:none}}
-.mobile-menu{display:none;padding:12px 16px 20px;flex-direction:column;gap:4px;border-top:1px solid rgba(31,41,55,.5)}
-.mobile-menu.open{display:flex}
-.mobile-menu a{color:var(--txt2);padding:10px 8px;border-radius:8px;font-weight:500}
-.mobile-menu a:hover{color:#fff;background:rgba(31,41,55,.5)}
-.mobile-menu a.active{color:var(--gold-bright)}
-
-/* ============ HERO ============ */
-.hero{position:relative;padding:104px 0 48px;background:linear-gradient(180deg,#141414 0%,var(--page) 100%);overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background:url('assets/plans/copper-ridge/hero.webp') center 30%/cover no-repeat;opacity:.22}
-.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 70% 20%,rgba(184,134,11,.16),transparent 70%);pointer-events:none}
-@media(min-width:640px){.hero{padding:132px 0 64px}}
-.hero .wrap{position:relative;z-index:1}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--gold-bright);text-transform:uppercase;margin-bottom:14px}
-.eyebrow::before{content:"";width:26px;height:2px;background:var(--gold)}
-h1{font-size:clamp(30px,5vw,54px);font-weight:800;line-height:1.08;letter-spacing:-.02em;max-width:760px}
-h1 .grad{background:linear-gradient(90deg,var(--gold-bright),#F5D061);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero-sub{margin-top:12px;font-size:14.5px;color:var(--txt2);max-width:560px}
-@media(min-width:640px){.hero-sub{font-size:18px;margin-top:16px}}
-.hero-chips{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px}
-.chip{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:500;color:var(--txt2);background:rgba(37,37,37,.9);border:1px solid var(--bdark);padding:6px 13px;border-radius:999px}
-.chip .dot{width:5px;height:5px;border-radius:50%;background:var(--gold-bright)}
-
-/* ============ FILTER BAR ============ */
-.filterbar{margin-top:-26px;position:relative;z-index:2}
-.filter-card{background:var(--card);border:1px solid var(--bdark2);border-radius:16px;box-shadow:0 20px 40px -12px rgba(0,0,0,.4);padding:12px 14px;display:flex;flex-wrap:wrap;align-items:center;gap:8px;overflow-x:auto;scrollbar-width:none}
-.filter-card::-webkit-scrollbar{display:none}
-.fchip{white-space:nowrap;border:1px solid var(--bdark);background:#1F1F1F;color:var(--txt2);font-size:12.5px;font-weight:500;padding:7px 14px;border-radius:999px;cursor:pointer;transition:all .15s}
-.fchip:hover{border-color:var(--gold);color:var(--gold-bright)}
-.fchip.active{background:linear-gradient(90deg,var(--gold),var(--gold2));border-color:transparent;color:#fff}
-.fcount{margin-left:auto;font-size:12px;color:var(--txt3);font-weight:500;white-space:nowrap}
-@media(max-width:640px){.fcount{display:none}}
-
-/* ============ SECTION HEAD ============ */
-.section{padding:48px 0 4px}
-@media(min-width:640px){.section{padding:64px 0 8px}}
-.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:24px;flex-wrap:wrap}
-h2{font-size:clamp(24px,3.5vw,34px);font-weight:800;letter-spacing:-.02em}
-h2 .accent{color:var(--gold-bright)}
-.sec-sub{color:var(--txt3);font-size:14px;margin-top:6px;max-width:560px}
-@media(min-width:640px){.sec-sub{font-size:15px}}
-.sec-link{color:var(--gold-bright);font-weight:600;font-size:14px;white-space:nowrap}
-.sec-link:hover{color:var(--gold)}
-
-/* ============ CARDS ============ */
-.grid{display:grid;grid-template-columns:1fr;gap:20px}
-@media(min-width:900px){.grid{grid-template-columns:repeat(3,1fr);gap:24px}}
-@media(max-width:899px){
-  .grid{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:8px;margin:0 -16px;padding-left:16px;padding-right:16px}
-  .grid::-webkit-scrollbar{display:none}
-  .grid .card{min-width:85%;scroll-snap-align:start;max-width:85%}
-}
-.card{background:var(--card);border:1px solid var(--bdark2);border-radius:16px;overflow:hidden;box-shadow:0 4px 12px -2px rgba(0,0,0,.25);transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column}
-.card:hover{transform:translateY(-5px);box-shadow:0 25px 45px -12px rgba(0,0,0,.5);border-color:rgba(184,134,11,.5)}
-.card-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:#151515}
-@media(max-width:640px){.card-img{aspect-ratio:16/11}}
-.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
-.card:hover .card-img img{transform:scale(1.04)}
-.badge-video{position:absolute;left:12px;bottom:12px;display:inline-flex;align-items:center;gap:7px;background:rgba(17,17,17,.82);backdrop-filter:blur(8px);color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.14)}
-.badge-video .play{width:15px;height:15px;border-radius:50%;background:linear-gradient(90deg,var(--gold),var(--gold2));display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.badge-video .play svg{width:7px;height:7px;fill:#fff}
-.badge-code{position:absolute;right:14px;top:14px;background:rgba(17,17,17,.72);backdrop-filter:blur(8px);color:var(--gold-bright);font-size:11px;font-weight:700;letter-spacing:.06em;padding:4px 9px;border-radius:8px;border:1px solid rgba(255,255,255,.1)}
-.card-body{padding:16px;display:flex;flex-direction:column;gap:12px;flex:1}
-@media(min-width:640px){.card-body{padding:20px 22px 22px;gap:14px}}
-.card-title{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.card-title h3{font-size:18px;font-weight:700;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-@media(min-width:640px){.card-title h3{font-size:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
-.style-tag{font-size:11px;font-weight:600;color:var(--gold-bright);background:rgba(184,134,11,.12);border:1px solid rgba(184,134,11,.3);padding:4px 10px;border-radius:999px;white-space:nowrap}
-.card-arch{font-size:12.5px;color:#ADADAD;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-@media(min-width:640px){.card-arch{font-size:13.5px}}
-.specs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;border:1px solid var(--bdark2);border-radius:12px;padding:10px 6px;background:#1F1F1F}
-.spec{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center}
-.spec svg{color:var(--gold);width:15px;height:15px}
-@media(min-width:640px){.spec svg{width:17px;height:17px}}
-.spec b{font-size:13px;font-weight:700}
-@media(min-width:640px){.spec b{font-size:14px}}
-.spec span{font-size:10px;color:#ABABAB;font-weight:500;text-transform:uppercase;letter-spacing:.03em}
-@media(min-width:640px){.spec span{font-size:10.5px}}
-.price-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;background:linear-gradient(135deg,rgba(184,134,11,.13),rgba(150,111,9,.07));border:1px solid rgba(184,134,11,.3);border-radius:12px}
-.price-main b{display:block;font-size:22px;font-weight:800;letter-spacing:-.02em;color:var(--gold-bright);line-height:1.1}
-@media(min-width:640px){.price-main b{font-size:24px}}
-.price-main span{font-size:11px;color:var(--txt3);font-weight:500}
-.price-alt{text-align:right;font-size:11px;color:var(--txt3);line-height:1.35}
-.price-alt b{display:block;color:var(--txt2);font-weight:700;font-size:14px}
-.card-ctas{display:flex;flex-direction:column;gap:8px;margin-top:auto}
-@media(min-width:640px){.card-ctas{flex-direction:row}}
-.btn-gold.card-btn{padding:12px 16px;width:100%;flex:1}
-.txtlink{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-size:13px;font-weight:600;color:var(--gold-bright);padding:8px 6px;transition:color .15s;white-space:nowrap}
-.txtlink:hover{color:var(--gold)}
-@media(min-width:640px){.txtlink{flex:1;padding:12px 16px}}
-
-/* ============ DETAIL SECTIONS ============ */
-.detail{padding:48px 0;border-top:1px solid rgba(74,74,74,.25);scroll-margin-top:88px}
-.detail:nth-of-type(odd){background:var(--page2)}
-@media(min-width:640px){.detail{padding:60px 0}}
-.detail-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:22px}
-.detail-head h3{font-size:clamp(22px,3vw,30px);font-weight:800;letter-spacing:-.02em}
-.detail-head .code{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:var(--gold-bright);font-weight:600;background:rgba(184,134,11,.12);border:1px solid rgba(184,134,11,.3);padding:4px 10px;border-radius:8px}
-.dcols{display:grid;grid-template-columns:1fr;gap:28px}
-@media(min-width:960px){.dcols{grid-template-columns:1.5fr 1fr;align-items:start;gap:36px}}
-.player{position:relative;border-radius:16px;overflow:hidden;box-shadow:0 20px 40px -12px rgba(0,0,0,.5);background:#111;aspect-ratio:16/9}
-.player video{width:100%;height:100%;object-fit:cover;display:block}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
-@media(max-width:640px){.gallery{grid-template-columns:repeat(2,1fr);gap:6px}}
-.gallery img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .3s;cursor:zoom-in;border:1px solid var(--bdark2)}
-.gallery img:hover{transform:scale(1.02)}
-.floorplan{margin-top:10px;border:1px solid var(--bdark2);border-radius:12px;overflow:hidden;background:#F5F5F2}
-.floorplan img{width:100%;object-fit:contain;max-height:520px}
-.fp-label{display:flex;justify-content:space-between;gap:8px;padding:9px 14px;font-size:11.5px;font-weight:600;color:var(--txt3);border-bottom:1px solid var(--bdark2);background:#1F1F1F}
-.fp-label b{color:var(--txt2)}
-
-/* spec panel */
-.panel{background:var(--card);border:1px solid var(--bdark2);border-radius:16px;padding:20px;box-shadow:0 4px 12px -2px rgba(0,0,0,.25)}
-@media(min-width:960px){.panel{position:sticky;top:96px;padding:24px}}
-.panel h4{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-bright);margin-bottom:12px}
-.speclist{list-style:none;display:flex;flex-direction:column}
-.speclist li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid rgba(74,74,74,.25);font-size:13px}
-.speclist li:last-child{border-bottom:none}
-.speclist .k{color:var(--txt3)}
-.speclist .v{font-weight:600;text-align:right;color:var(--txt2)}
-.feats{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 2px}
-.feat{font-size:11.5px;font-weight:500;color:var(--txt2);background:#1F1F1F;border:1px solid var(--bdark2);padding:5px 10px;border-radius:999px}
-.ladder{margin-top:18px;border:1px solid rgba(184,134,11,.35);border-radius:14px;overflow:hidden}
-.rung{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 15px;background:rgba(184,134,11,.08);border-bottom:1px solid rgba(184,134,11,.2)}
-.rung:last-of-type{border-bottom:none}
-.rung .t{font-size:12.5px;font-weight:600;color:var(--txt2)}
-.rung .t span{display:block;font-size:11px;font-weight:500;color:var(--txt3)}
-.rung .p{font-weight:800;font-size:16px;color:var(--gold-bright);white-space:nowrap}
-.rung.custom{background:rgba(184,134,11,.03)}
-.buybox{padding:14px;display:flex;flex-direction:column;gap:9px;background:linear-gradient(135deg,rgba(184,134,11,.12),rgba(150,111,9,.06))}
-.trust{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
-.trust div{display:flex;align-items:center;gap:6px;font-size:11.5px;font-weight:500;color:var(--txt3)}
-.trust svg{width:13px;height:13px;color:var(--gold)}
-
-/* ============ LADDER STRIP ============ */
-.how{margin-top:48px;padding:56px 0;border-top:1px solid rgba(74,74,74,.25);scroll-margin-top:88px}
-@media(min-width:640px){.how{margin-top:56px;padding:64px 0}}
-.how .sec-sub{color:var(--txt3)}
-.steps{display:grid;grid-template-columns:1fr;gap:16px;margin-top:30px}
-@media(min-width:860px){.steps{grid-template-columns:repeat(3,1fr);gap:20px}}
-.step{background:var(--card);border:1px solid var(--bdark2);border-radius:16px;padding:22px}
-@media(min-width:640px){.step{padding:26px}}
-.step .num{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--gold),var(--gold2));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;margin-bottom:12px}
-.step h3{font-size:16px;font-weight:700;margin-bottom:6px}
-.step p{font-size:13px;color:var(--txt3);line-height:1.6}
-.step .tag{margin-top:10px;display:inline-block;font-size:11.5px;font-weight:600;color:var(--gold-bright)}
-
-/* ============ CONCEPT TEASER + CALC CTA ============ */
-.dual{padding:48px 0}
-@media(min-width:640px){.dual{padding:64px 0}}
-.dual-grid{display:grid;grid-template-columns:1fr;gap:16px}
-@media(min-width:860px){.dual-grid{grid-template-columns:1.2fr 1fr;gap:20px}}
-.concepts{background:var(--card);border-radius:16px;padding:26px;border:1px solid var(--bdark2);position:relative;overflow:hidden}
-.concepts::after{content:"";position:absolute;inset:0;background:radial-gradient(50% 80% at 90% 10%,rgba(184,134,11,.15),transparent 70%);pointer-events:none}
-.concepts h3{font-size:19px;font-weight:700;position:relative}
-.concepts p{color:var(--txt3);font-size:13.5px;margin:8px 0 18px;position:relative;max-width:460px}
-.concepts .btn-outline-dark{position:relative;display:inline-flex}
-.calccta{background:linear-gradient(120deg,var(--gold),var(--gold2) 70%,var(--gold3));color:#fff;border-radius:16px;padding:26px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 20px 40px -12px rgba(150,111,9,.35)}
-.calccta h3{font-size:19px;font-weight:800;letter-spacing:-.01em}
-.calccta p{font-size:13.5px;margin:8px 0 16px;color:rgba(255,255,255,.92)}
-.calccta a{align-self:flex-start;background:#fff;color:var(--gold3);font-weight:700;font-size:14px;padding:11px 20px;border-radius:10px;transition:transform .15s}
-.calccta a:hover{transform:scale(1.03)}
-
-/* ============ FOOTER (cloned from main site) ============ */
-footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;padding:40px 0;width:0;min-width:100%}
-@media(min-width:640px){footer{padding:48px 0}}
-.foot-card{background:rgba(37,37,37,.9);backdrop-filter:blur(4px);border-radius:16px;border:1px solid rgba(31,41,55,.5);box-shadow:0 25px 50px -12px rgba(0,0,0,.25);padding:28px}
-@media(min-width:640px){.foot-card{padding:32px}}
-.foot-grid{display:grid;grid-template-columns:1fr;gap:24px}
-@media(min-width:640px){.foot-grid{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:768px){.foot-grid{grid-template-columns:repeat(4,1fr);gap:32px}}
-.foot-brand h3{font-size:17px;font-weight:700}
-@media(min-width:640px){.foot-brand h3{font-size:20px}}
-.foot-brand .desc{display:flex;gap:8px;align-items:flex-start;color:var(--txt2);font-size:13.5px;margin-top:14px}
-.foot-brand h4{font-size:14px;font-weight:700;margin:16px 0 12px;color:#fff}
-.socials{display:flex;gap:18px}
-.socials a{display:flex;align-items:center;justify-content:center;padding:11px;border-radius:12px;box-shadow:0 10px 15px -3px rgba(0,0,0,.3);transition:all .3s}
-.socials a:hover{transform:translateY(-2px)}
-.socials svg{width:21px;height:21px;color:#fff;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.foot-col h3{font-size:17px;font-weight:700}
-@media(min-width:640px){.foot-col h3{font-size:20px}}
-.foot-links{margin-top:12px;display:flex;flex-direction:column;gap:8px}
-.foot-links a{color:var(--txt2);font-size:13.5px;transition:color .15s}
-.foot-links a:hover{color:var(--gold-bright)}
-.foot-contact{margin-top:12px;display:flex;flex-direction:column;gap:12px}
-.foot-contact div{display:flex;gap:8px;align-items:flex-start;color:var(--txt2);font-size:13.5px}
-.foot-cta{margin-top:16px;background:linear-gradient(90deg,var(--gold),var(--gold2));color:#fff;padding:12px 22px;border-radius:12px;font-weight:600;text-align:center;display:block;box-shadow:0 10px 15px -3px rgba(0,0,0,.3);transition:all .3s}
-.foot-cta:hover{background:linear-gradient(90deg,var(--gold2),var(--gold3))}
-.foot-bottom{margin-top:28px;padding-top:28px;border-top:1px solid rgba(55,65,81,.5);text-align:center;color:var(--txt3);font-size:13px}
-.foot-legal{margin-top:8px;display:flex;justify-content:center;gap:16px;font-size:12px;color:var(--txt4)}
-.foot-legal a:hover{color:var(--txt2)}
-
-/* lightbox */
-.lightbox{display:none;position:fixed;inset:0;background:rgba(10,10,10,.94);z-index:100;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
-.lightbox.open{display:flex}
-.lightbox img{max-width:100%;max-height:92vh;border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
-</style>
+<link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
 
@@ -259,7 +24,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
         <div class="nav-links">
           <a href="https://barnhaussteelbuilders.com/services">Services</a>
           <a href="https://barnhaussteelbuilders.com/our-process">Our Process</a>
-          <a href="#" class="active">Plan Catalog</a>
+          <a href="/" class="active">Plan Catalog</a>
           <a href="https://barnhaussteelbuilders.com/gallery">Project Gallery</a>
         </div>
         <div class="nav-cta">
@@ -270,7 +35,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
       <div class="mobile-menu" id="mmenu">
         <a href="https://barnhaussteelbuilders.com/services">Services</a>
         <a href="https://barnhaussteelbuilders.com/our-process">Our Process</a>
-        <a href="#" class="active">Plan Catalog</a>
+        <a href="/" class="active">Plan Catalog</a>
         <a href="https://barnhaussteelbuilders.com/gallery">Project Gallery</a>
         <a href="https://barnhaussteelbuilders.com/cost-calculator">Cost Calculator</a>
         <a href="https://barnhaussteelbuilders.com/contact">Get Started</a>
@@ -319,8 +84,8 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
     <div class="grid">
 
       <article class="card">
-        <a href="#copper-ridge" class="card-img" aria-label="View The Copper Ridge">
-          <img src="assets/plans/copper_ridge/hero.webp" alt="The Copper Ridge — exterior" loading="lazy">
+        <a href="plans/copper_ridge/" class="card-img" aria-label="View The Copper Ridge">
+          <img src="/assets/plans/copper_ridge/hero.webp" alt="The Copper Ridge — exterior" loading="lazy">
           <span class="badge-code">BH-CPR-3525</span>
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
         </a>
@@ -341,15 +106,15 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
             <div class="price-alt"><b>$2,200</b>Construction Set</div>
           </div>
           <div class="card-ctas">
-            <a class="btn-gold card-btn" href="#copper-ridge">View Plan</a>
+            <a class="btn-gold card-btn" href="plans/copper_ridge/">View Plan</a>
             <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
           </div>
         </div>
       </article>
 
       <article class="card">
-        <a href="#paradiso" class="card-img" aria-label="View The Paradiso">
-          <img src="assets/plans/paradiso/hero.webp" alt="The Paradiso — exterior" loading="lazy">
+        <a href="plans/paradiso/" class="card-img" aria-label="View The Paradiso">
+          <img src="/assets/plans/paradiso/hero.webp" alt="The Paradiso — exterior" loading="lazy">
           <span class="badge-code">BH-PAR-3371</span>
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
         </a>
@@ -370,15 +135,15 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
             <div class="price-alt"><b>$2,200</b>Construction Set</div>
           </div>
           <div class="card-ctas">
-            <a class="btn-gold card-btn" href="#paradiso">View Plan</a>
+            <a class="btn-gold card-btn" href="plans/paradiso/">View Plan</a>
             <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
           </div>
         </div>
       </article>
 
       <article class="card">
-        <a href="#laiken" class="card-img" aria-label="View The Laiken">
-          <img src="assets/plans/laiken/hero.webp" alt="The Laiken — exterior" loading="lazy">
+        <a href="plans/laiken/" class="card-img" aria-label="View The Laiken">
+          <img src="/assets/plans/laiken/hero.webp" alt="The Laiken — exterior" loading="lazy">
           <span class="badge-code">BH-LKN-3226</span>
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
         </a>
@@ -399,15 +164,15 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
             <div class="price-alt"><b>$2,200</b>Construction Set</div>
           </div>
           <div class="card-ctas">
-            <a class="btn-gold card-btn" href="#laiken">View Plan</a>
+            <a class="btn-gold card-btn" href="plans/laiken/">View Plan</a>
             <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
           </div>
         </div>
       </article>
 
       <article class="card">
-        <a href="#bedrock" class="card-img" aria-label="View The Bedrock">
-          <img src="assets/plans/bedrock/hero.webp" alt="The Bedrock — exterior" loading="lazy">
+        <a href="plans/bedrock/" class="card-img" aria-label="View The Bedrock">
+          <img src="/assets/plans/bedrock/hero.webp" alt="The Bedrock — exterior" loading="lazy">
           <span class="badge-code">BH-BED-2163</span>
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
         </a>
@@ -428,15 +193,15 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
             <div class="price-alt"><b>$2,200</b>Construction Set</div>
           </div>
           <div class="card-ctas">
-            <a class="btn-gold card-btn" href="#bedrock">View Plan</a>
+            <a class="btn-gold card-btn" href="plans/bedrock/">View Plan</a>
             <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
           </div>
         </div>
       </article>
 
       <article class="card">
-        <a href="#blanco-vista" class="card-img" aria-label="View The Blanco Vista">
-          <img src="assets/plans/blanco_vista/hero.webp" alt="The Blanco Vista — exterior" loading="lazy">
+        <a href="plans/blanco_vista/" class="card-img" aria-label="View The Blanco Vista">
+          <img src="/assets/plans/blanco_vista/hero.webp" alt="The Blanco Vista — exterior" loading="lazy">
           <span class="badge-code">BH-BLV-2821</span>
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
         </a>
@@ -457,15 +222,15 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
             <div class="price-alt"><b>$2,200</b>Construction Set</div>
           </div>
           <div class="card-ctas">
-            <a class="btn-gold card-btn" href="#blanco-vista">View Plan</a>
+            <a class="btn-gold card-btn" href="plans/blanco_vista/">View Plan</a>
             <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
           </div>
         </div>
       </article>
 
       <article class="card">
-        <a href="#boulder-creek" class="card-img" aria-label="View The Boulder Creek">
-          <img src="assets/plans/boulder_creek/hero.webp" alt="The Boulder Creek — exterior" loading="lazy">
+        <a href="plans/boulder_creek/" class="card-img" aria-label="View The Boulder Creek">
+          <img src="/assets/plans/boulder_creek/hero.webp" alt="The Boulder Creek — exterior" loading="lazy">
           <span class="badge-code">BH-BLC-5127</span>
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
         </a>
@@ -486,15 +251,15 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
             <div class="price-alt"><b>$2,200</b>Construction Set</div>
           </div>
           <div class="card-ctas">
-            <a class="btn-gold card-btn" href="#boulder-creek">View Plan</a>
+            <a class="btn-gold card-btn" href="plans/boulder_creek/">View Plan</a>
             <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
           </div>
         </div>
       </article>
 
       <article class="card">
-        <a href="#briarwood" class="card-img" aria-label="View The Briarwood">
-          <img src="assets/plans/briarwood/hero.webp" alt="The Briarwood — exterior" loading="lazy">
+        <a href="plans/briarwood/" class="card-img" aria-label="View The Briarwood">
+          <img src="/assets/plans/briarwood/hero.webp" alt="The Briarwood — exterior" loading="lazy">
           <span class="badge-code">BH-BRW-2404</span>
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
         </a>
@@ -515,15 +280,15 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
             <div class="price-alt"><b>$2,200</b>Construction Set</div>
           </div>
           <div class="card-ctas">
-            <a class="btn-gold card-btn" href="#briarwood">View Plan</a>
+            <a class="btn-gold card-btn" href="plans/briarwood/">View Plan</a>
             <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
           </div>
         </div>
       </article>
 
       <article class="card">
-        <a href="#canyon-ridge" class="card-img" aria-label="View The Canyon Ridge">
-          <img src="assets/plans/canyon_ridge/hero.webp" alt="The Canyon Ridge — exterior" loading="lazy">
+        <a href="plans/canyon_ridge/" class="card-img" aria-label="View The Canyon Ridge">
+          <img src="/assets/plans/canyon_ridge/hero.webp" alt="The Canyon Ridge — exterior" loading="lazy">
           <span class="badge-code">BH-CNR-4186</span>
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
         </a>
@@ -544,15 +309,15 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
             <div class="price-alt"><b>$2,200</b>Construction Set</div>
           </div>
           <div class="card-ctas">
-            <a class="btn-gold card-btn" href="#canyon-ridge">View Plan</a>
+            <a class="btn-gold card-btn" href="plans/canyon_ridge/">View Plan</a>
             <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
           </div>
         </div>
       </article>
 
       <article class="card">
-        <a href="#clearwater" class="card-img" aria-label="View The Clearwater">
-          <img src="assets/plans/clearwater/hero.webp" alt="The Clearwater — exterior" loading="lazy">
+        <a href="plans/clearwater/" class="card-img" aria-label="View The Clearwater">
+          <img src="/assets/plans/clearwater/hero.webp" alt="The Clearwater — exterior" loading="lazy">
           <span class="badge-code">BH-CLW-2526</span>
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
         </a>
@@ -573,15 +338,15 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
             <div class="price-alt"><b>$2,200</b>Construction Set</div>
           </div>
           <div class="card-ctas">
-            <a class="btn-gold card-btn" href="#clearwater">View Plan</a>
+            <a class="btn-gold card-btn" href="plans/clearwater/">View Plan</a>
             <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
           </div>
         </div>
       </article>
 
       <article class="card">
-        <a href="#crestview" class="card-img" aria-label="View The Crestview">
-          <img src="assets/plans/crestview/hero.webp" alt="The Crestview — exterior" loading="lazy">
+        <a href="plans/crestview/" class="card-img" aria-label="View The Crestview">
+          <img src="/assets/plans/crestview/hero.webp" alt="The Crestview — exterior" loading="lazy">
           <span class="badge-code">BH-CRV-2616</span>
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
         </a>
@@ -602,15 +367,15 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
             <div class="price-alt"><b>$2,200</b>Construction Set</div>
           </div>
           <div class="card-ctas">
-            <a class="btn-gold card-btn" href="#crestview">View Plan</a>
+            <a class="btn-gold card-btn" href="plans/crestview/">View Plan</a>
             <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
           </div>
         </div>
       </article>
 
       <article class="card">
-        <a href="#cypress-creek" class="card-img" aria-label="View The Cypress Creek">
-          <img src="assets/plans/cypress_creek/hero.webp" alt="The Cypress Creek — exterior" loading="lazy">
+        <a href="plans/cypress_creek/" class="card-img" aria-label="View The Cypress Creek">
+          <img src="/assets/plans/cypress_creek/hero.webp" alt="The Cypress Creek — exterior" loading="lazy">
           <span class="badge-code">BH-CYC-2702</span>
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
         </a>
@@ -631,15 +396,15 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
             <div class="price-alt"><b>$2,200</b>Construction Set</div>
           </div>
           <div class="card-ctas">
-            <a class="btn-gold card-btn" href="#cypress-creek">View Plan</a>
+            <a class="btn-gold card-btn" href="plans/cypress_creek/">View Plan</a>
             <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
           </div>
         </div>
       </article>
 
       <article class="card">
-        <a href="#highland" class="card-img" aria-label="View The Highland">
-          <img src="assets/plans/highland/hero.webp" alt="The Highland — exterior" loading="lazy">
+        <a href="plans/highland/" class="card-img" aria-label="View The Highland">
+          <img src="/assets/plans/highland/hero.webp" alt="The Highland — exterior" loading="lazy">
           <span class="badge-code">BH-HLD-3100</span>
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
         </a>
@@ -660,15 +425,15 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
             <div class="price-alt"><b>$2,200</b>Construction Set</div>
           </div>
           <div class="card-ctas">
-            <a class="btn-gold card-btn" href="#highland">View Plan</a>
+            <a class="btn-gold card-btn" href="plans/highland/">View Plan</a>
             <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
           </div>
         </div>
       </article>
 
       <article class="card">
-        <a href="#ironwood" class="card-img" aria-label="View The Ironwood">
-          <img src="assets/plans/ironwood/hero.webp" alt="The Ironwood — exterior" loading="lazy">
+        <a href="plans/ironwood/" class="card-img" aria-label="View The Ironwood">
+          <img src="/assets/plans/ironwood/hero.webp" alt="The Ironwood — exterior" loading="lazy">
           <span class="badge-code">BH-IRW-2564</span>
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
         </a>
@@ -689,15 +454,15 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
             <div class="price-alt"><b>$2,200</b>Construction Set</div>
           </div>
           <div class="card-ctas">
-            <a class="btn-gold card-btn" href="#ironwood">View Plan</a>
+            <a class="btn-gold card-btn" href="plans/ironwood/">View Plan</a>
             <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
           </div>
         </div>
       </article>
 
       <article class="card">
-        <a href="#live-oak" class="card-img" aria-label="View The Live Oak">
-          <img src="assets/plans/live_oak/hero.webp" alt="The Live Oak — exterior" loading="lazy">
+        <a href="plans/live_oak/" class="card-img" aria-label="View The Live Oak">
+          <img src="/assets/plans/live_oak/hero.webp" alt="The Live Oak — exterior" loading="lazy">
           <span class="badge-code">BH-LVO-5513</span>
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
         </a>
@@ -718,15 +483,15 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
             <div class="price-alt"><b>$2,200</b>Construction Set</div>
           </div>
           <div class="card-ctas">
-            <a class="btn-gold card-btn" href="#live-oak">View Plan</a>
+            <a class="btn-gold card-btn" href="plans/live_oak/">View Plan</a>
             <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
           </div>
         </div>
       </article>
 
       <article class="card">
-        <a href="#mystique" class="card-img" aria-label="View The Mystique">
-          <img src="assets/plans/mystique/hero.webp" alt="The Mystique — exterior" loading="lazy">
+        <a href="plans/mystique/" class="card-img" aria-label="View The Mystique">
+          <img src="/assets/plans/mystique/hero.webp" alt="The Mystique — exterior" loading="lazy">
           <span class="badge-code">BH-MYS-3085</span>
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
         </a>
@@ -747,15 +512,15 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
             <div class="price-alt"><b>$2,200</b>Construction Set</div>
           </div>
           <div class="card-ctas">
-            <a class="btn-gold card-btn" href="#mystique">View Plan</a>
+            <a class="btn-gold card-btn" href="plans/mystique/">View Plan</a>
             <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
           </div>
         </div>
       </article>
 
       <article class="card">
-        <a href="#oakridge" class="card-img" aria-label="View The Oakridge">
-          <img src="assets/plans/oakridge/hero.webp" alt="The Oakridge — exterior" loading="lazy">
+        <a href="plans/oakridge/" class="card-img" aria-label="View The Oakridge">
+          <img src="/assets/plans/oakridge/hero.webp" alt="The Oakridge — exterior" loading="lazy">
           <span class="badge-code">BH-OAK-2511</span>
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
         </a>
@@ -776,15 +541,15 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
             <div class="price-alt"><b>$2,200</b>Construction Set</div>
           </div>
           <div class="card-ctas">
-            <a class="btn-gold card-btn" href="#oakridge">View Plan</a>
+            <a class="btn-gold card-btn" href="plans/oakridge/">View Plan</a>
             <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
           </div>
         </div>
       </article>
 
       <article class="card">
-        <a href="#pure-pastures" class="card-img" aria-label="View The Pure Pastures">
-          <img src="assets/plans/pure_pastures/hero.webp" alt="The Pure Pastures — exterior" loading="lazy">
+        <a href="plans/pure_pastures/" class="card-img" aria-label="View The Pure Pastures">
+          <img src="/assets/plans/pure_pastures/hero.webp" alt="The Pure Pastures — exterior" loading="lazy">
           <span class="badge-code">BH-PPA-2626</span>
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
         </a>
@@ -805,15 +570,15 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
             <div class="price-alt"><b>$2,200</b>Construction Set</div>
           </div>
           <div class="card-ctas">
-            <a class="btn-gold card-btn" href="#pure-pastures">View Plan</a>
+            <a class="btn-gold card-btn" href="plans/pure_pastures/">View Plan</a>
             <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
           </div>
         </div>
       </article>
 
       <article class="card">
-        <a href="#saddleback" class="card-img" aria-label="View The Saddleback">
-          <img src="assets/plans/saddleback/hero.webp" alt="The Saddleback — exterior" loading="lazy">
+        <a href="plans/saddleback/" class="card-img" aria-label="View The Saddleback">
+          <img src="/assets/plans/saddleback/hero.webp" alt="The Saddleback — exterior" loading="lazy">
           <span class="badge-code">BH-SDB-3141</span>
           <span class="badge-video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z"/></svg></span>Walkthrough</span>
         </a>
@@ -834,1476 +599,11 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
             <div class="price-alt"><b>$2,200</b>Construction Set</div>
           </div>
           <div class="card-ctas">
-            <a class="btn-gold card-btn" href="#saddleback">View Plan</a>
+            <a class="btn-gold card-btn" href="plans/saddleback/">View Plan</a>
             <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
           </div>
         </div>
       </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PLAN DETAIL: COPPER RIDGE ============ -->
-<section class="detail" id="copper-ridge">
-  <div class="wrap">
-    <div class="detail-head">
-      <h3>The Copper Ridge</h3>
-      <span class="code">BH-CPR-3525 · Modern Ranch</span>
-    </div>
-    <div class="dcols">
-      <div>
-        <div class="player">
-          <video preload="none" controls poster="assets/plans/copper_ridge/hero.webp">
-            <source src="https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/copper_ridge/Copper_Ridge_FullHouse_Marketing_Enscape_v1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="gallery">
-          <img src="assets/plans/copper_ridge/g01.webp" alt="Copper Ridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/copper_ridge/g02.webp" alt="Copper Ridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/copper_ridge/g03.webp" alt="Copper Ridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/copper_ridge/g04.webp" alt="Copper Ridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/copper_ridge/g05.webp" alt="Copper Ridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/copper_ridge/g06.webp" alt="Copper Ridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/copper_ridge/g07.webp" alt="Copper Ridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/copper_ridge/g08.webp" alt="Copper Ridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/copper_ridge/g09.webp" alt="Copper Ridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/copper_ridge/g10.webp" alt="Copper Ridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/copper_ridge/g11.webp" alt="Copper Ridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/copper_ridge/g12.webp" alt="Copper Ridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/copper_ridge/g13.webp" alt="Copper Ridge — view" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 1 Floor Plan</span><b>3,525 SF living · 5,277 SF under roof</b></div>
-          <img src="assets/plans/copper_ridge/fp1.webp" alt="Copper Ridge floor plan — Level 1" class="zoomable" loading="lazy">
-        </div>
-      </div>
-      <aside class="panel">
-        <h4>Plan Specifications</h4>
-        <ul class="speclist">
-          <li><span class="k">Living area</span><span class="v">3,525 SF</span></li>
-          <li><span class="k">Stories</span><span class="v">1</span></li>
-          <li><span class="k">Bedrooms</span><span class="v">3 (en-suite)</span></li>
-          <li><span class="k">Bathrooms</span><span class="v">4.5</span></li>
-          <li><span class="k">Garage / carport</span><span class="v">2-Car · 736 SF</span></li>
-          <li><span class="k">Porches &amp; decks</span><span class="v">1,017 SF</span></li>
-          <li><span class="k">Total under roof</span><span class="v">5,277 SF</span></li>
-          <li><span class="k">Footprint</span><span class="v">123'-10" x 66'-8"</span></li>
-          <li><span class="k">Ridge height</span><span class="v">25'-3"</span></li>
-          <li><span class="k">Structure</span><span class="v">Barnhaus Hybrid Structural Steel (HSS Columns & Exposed King-Post Gabl</span></li>
-        </ul>
-        <div class="feats">
-          <span class="feat">Vaulted Wood Plank Clerestory Gr…</span>
-          <span class="feat">Chefs Kitchen With Waterfall Isl…</span>
-          <span class="feat">Dedicated Executive Home Office …</span>
-          <span class="feat">Primary Suite With Vaulted Ceili…</span>
-          <span class="feat">Dedicated Exterior Access Pool C…</span>
-          <span class="feat">Covered 60X32 Outdoor Kitchen Ve…</span>
-        </div>
-        <div class="ladder buybox">
-          <div class="rung">
-            <div class="t">PDF Study Set<span>Instant download</span></div>
-            <div class="p">$99</div>
-          </div>
-          <div class="rung">
-            <div class="t">PDF Construction Set<span>Full builder-ready documents</span></div>
-            <div class="p">$2,200</div>
-          </div>
-          <div class="rung custom">
-            <div class="t">Modify This Plan<span>AI-guided, designer-reviewed</span></div>
-            <div class="p">from $500</div>
-          </div>
-          <a class="btn-gold card-btn" href="https://store.barnhaussteelbuilders.com">Buy Study Set — $99</a>
-          <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
-          <div class="trust">
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Builder-ready documents</div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Works with any builder</div>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
-<!-- ============ PLAN DETAIL: PARADISO ============ -->
-<section class="detail" id="paradiso">
-  <div class="wrap">
-    <div class="detail-head">
-      <h3>The Paradiso</h3>
-      <span class="code">BH-PAR-3371 · Texas Hill Country</span>
-    </div>
-    <div class="dcols">
-      <div>
-        <div class="player">
-          <video preload="none" controls poster="assets/plans/paradiso/hero.webp">
-            <source src="https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/paradiso/Paradiso_FullHouse_Marketing_Enscape_v1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="gallery">
-          <img src="assets/plans/paradiso/g01.webp" alt="Paradiso — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/paradiso/g02.webp" alt="Paradiso — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/paradiso/g03.webp" alt="Paradiso — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/paradiso/g04.webp" alt="Paradiso — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/paradiso/g05.webp" alt="Paradiso — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/paradiso/g06.webp" alt="Paradiso — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/paradiso/g07.webp" alt="Paradiso — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/paradiso/g08.webp" alt="Paradiso — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/paradiso/g09.webp" alt="Paradiso — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/paradiso/g10.webp" alt="Paradiso — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/paradiso/g11.webp" alt="Paradiso — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/paradiso/g12.webp" alt="Paradiso — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/paradiso/g13.webp" alt="Paradiso — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/paradiso/g14.webp" alt="Paradiso — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/paradiso/g15.webp" alt="Paradiso — view" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 1 Floor Plan</span><b>3,371 SF living · 4,948 SF under roof</b></div>
-          <img src="assets/plans/paradiso/fp1.webp" alt="Paradiso floor plan — Level 1" class="zoomable" loading="lazy">
-        </div>
-      </div>
-      <aside class="panel">
-        <h4>Plan Specifications</h4>
-        <ul class="speclist">
-          <li><span class="k">Living area</span><span class="v">3,371 SF</span></li>
-          <li><span class="k">Stories</span><span class="v">1</span></li>
-          <li><span class="k">Bedrooms</span><span class="v">3 (en-suite)</span></li>
-          <li><span class="k">Bathrooms</span><span class="v">3.5</span></li>
-          <li><span class="k">Garage / carport</span><span class="v">3-Car · 938 SF</span></li>
-          <li><span class="k">Porches &amp; decks</span><span class="v">639 SF</span></li>
-          <li><span class="k">Total under roof</span><span class="v">4,948 SF</span></li>
-          <li><span class="k">Footprint</span><span class="v">90'-3" x 93'-0"</span></li>
-          <li><span class="k">Ridge height</span><span class="v">20'-0"</span></li>
-          <li><span class="k">Structure</span><span class="v">Barnhaus Engineered Framing + Smooth Warm Light-Gray Architectural Stu</span></li>
-        </ul>
-        <div class="feats">
-          <span class="feat">Curved Double Island Chefs Kitch…</span>
-          <span class="feat">Stepped Ceiling Great Room With …</span>
-          <span class="feat">Private Primary Wing With Dual H…</span>
-          <span class="feat">Three All Ensuite Bedrooms Plus …</span>
-          <span class="feat">Side Entry 3 Car Garage With Dog…</span>
-          <span class="feat">Elevated 34X21 Vaulted Timber Co…</span>
-        </div>
-        <div class="ladder buybox">
-          <div class="rung">
-            <div class="t">PDF Study Set<span>Instant download</span></div>
-            <div class="p">$99</div>
-          </div>
-          <div class="rung">
-            <div class="t">PDF Construction Set<span>Full builder-ready documents</span></div>
-            <div class="p">$2,200</div>
-          </div>
-          <div class="rung custom">
-            <div class="t">Modify This Plan<span>AI-guided, designer-reviewed</span></div>
-            <div class="p">from $500</div>
-          </div>
-          <a class="btn-gold card-btn" href="https://store.barnhaussteelbuilders.com">Buy Study Set — $99</a>
-          <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
-          <div class="trust">
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Builder-ready documents</div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Works with any builder</div>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
-<!-- ============ PLAN DETAIL: LAIKEN ============ -->
-<section class="detail" id="laiken">
-  <div class="wrap">
-    <div class="detail-head">
-      <h3>The Laiken</h3>
-      <span class="code">BH-LKN-3226 · Modern Barnhaus Pavilion</span>
-    </div>
-    <div class="dcols">
-      <div>
-        <div class="player">
-          <video preload="none" controls poster="assets/plans/laiken/hero.webp">
-            <source src="https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/laiken/Laiken_FullHouse_Marketing_Enscape_v1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="gallery">
-          <img src="assets/plans/laiken/g01.webp" alt="Laiken — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/laiken/g02.webp" alt="Laiken — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/laiken/g03.webp" alt="Laiken — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/laiken/g04.webp" alt="Laiken — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/laiken/g05.webp" alt="Laiken — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/laiken/g06.webp" alt="Laiken — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/laiken/g07.webp" alt="Laiken — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/laiken/g08.webp" alt="Laiken — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/laiken/g09.webp" alt="Laiken — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/laiken/g10.webp" alt="Laiken — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/laiken/g11.webp" alt="Laiken — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/laiken/g12.webp" alt="Laiken — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/laiken/g13.webp" alt="Laiken — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/laiken/g14.webp" alt="Laiken — view" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 1 Floor Plan</span><b>3,226 SF living · 5,688 SF under roof</b></div>
-          <img src="assets/plans/laiken/fp1.webp" alt="Laiken floor plan — Level 1" class="zoomable" loading="lazy">
-        </div>
-      </div>
-      <aside class="panel">
-        <h4>Plan Specifications</h4>
-        <ul class="speclist">
-          <li><span class="k">Living area</span><span class="v">3,226 SF</span></li>
-          <li><span class="k">Stories</span><span class="v">1</span></li>
-          <li><span class="k">Bedrooms</span><span class="v">3 (en-suite)</span></li>
-          <li><span class="k">Bathrooms</span><span class="v">4</span></li>
-          <li><span class="k">Garage / carport</span><span class="v">1,612 · 1,612 SF</span></li>
-          <li><span class="k">Porches &amp; decks</span><span class="v">850 SF</span></li>
-          <li><span class="k">Total under roof</span><span class="v">5,688 SF</span></li>
-          <li><span class="k">Footprint</span><span class="v">122'-8" x 54'-6"</span></li>
-          <li><span class="k">Ridge height</span><span class="v">26'-0"</span></li>
-          <li><span class="k">Structure</span><span class="v">Barnhaus Engineered Structural Steel & PBR Framing + Matte Dark Charco</span></li>
-        </ul>
-        <div class="feats">
-          <span class="feat">Vaulted 26' Central Glass Gable …</span>
-          <span class="feat">Two Sided See Through Fireplace …</span>
-          <span class="feat">Chefs Kitchen 13 5' Veined Stone…</span>
-          <span class="feat">Private East Owners Wing With Sp…</span>
-          <span class="feat">Dual West Wing En Suite Bedrooms…</span>
-          <span class="feat">Massive 44X39 Collector Garage W…</span>
-        </div>
-        <div class="ladder buybox">
-          <div class="rung">
-            <div class="t">PDF Study Set<span>Instant download</span></div>
-            <div class="p">$99</div>
-          </div>
-          <div class="rung">
-            <div class="t">PDF Construction Set<span>Full builder-ready documents</span></div>
-            <div class="p">$2,200</div>
-          </div>
-          <div class="rung custom">
-            <div class="t">Modify This Plan<span>AI-guided, designer-reviewed</span></div>
-            <div class="p">from $500</div>
-          </div>
-          <a class="btn-gold card-btn" href="https://store.barnhaussteelbuilders.com">Buy Study Set — $99</a>
-          <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
-          <div class="trust">
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Builder-ready documents</div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Works with any builder</div>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
-<!-- ============ PLAN DETAIL: BEDROCK ============ -->
-<section class="detail" id="bedrock">
-  <div class="wrap">
-    <div class="detail-head">
-      <h3>The Bedrock</h3>
-      <span class="code">BH-BED-2163 · 1 Bedroom + Study</span>
-    </div>
-    <div class="dcols">
-      <div>
-        <div class="player">
-          <video preload="none" controls poster="assets/plans/bedrock/hero.webp">
-            <source src="https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/bedrock/Bedrock_FullHouse_Marketing_Enscape_v1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="gallery">
-          <img src="assets/plans/bedrock/g01.webp" alt="Bedrock — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/bedrock/g02.webp" alt="Bedrock — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/bedrock/g03.webp" alt="Bedrock — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/bedrock/g04.webp" alt="Bedrock — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/bedrock/g05.webp" alt="Bedrock — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/bedrock/g06.webp" alt="Bedrock — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/bedrock/g07.webp" alt="Bedrock — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/bedrock/g08.webp" alt="Bedrock — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/bedrock/g09.webp" alt="Bedrock — view" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 1 Floor Plan</span><b>2,163 SF living · 4,005 SF under roof</b></div>
-          <img src="assets/plans/bedrock/fp1.webp" alt="Bedrock floor plan — Level 1" class="zoomable" loading="lazy">
-        </div>
-      </div>
-      <aside class="panel">
-        <h4>Plan Specifications</h4>
-        <ul class="speclist">
-          <li><span class="k">Living area</span><span class="v">2,163 SF</span></li>
-          <li><span class="k">Stories</span><span class="v">1</span></li>
-          <li><span class="k">Bedrooms</span><span class="v">2 (en-suite)</span></li>
-          <li><span class="k">Bathrooms</span><span class="v">2</span></li>
-          <li><span class="k">Garage / carport</span><span class="v">1,160 · 1,160 SF</span></li>
-          <li><span class="k">Porches &amp; decks</span><span class="v">0 SF</span></li>
-          <li><span class="k">Total under roof</span><span class="v">4,005 SF</span></li>
-          <li><span class="k">Footprint</span><span class="v">111'-1" x 87'-2"</span></li>
-          <li><span class="k">Ridge height</span><span class="v">18'-5"</span></li>
-          <li><span class="k">Structure</span><span class="v">Barnhaus Hybrid Structural Steel + Mono-Slope Standing-Seam Roofs</span></li>
-        </ul>
-        <div class="feats">
-          <span class="feat">Covered Front Portico & Rear Patio</span>
-          <span class="feat">Oversized Two Car Garage</span>
-          <span class="feat">Vaulted Great Room With Builtin …</span>
-          <span class="feat">Waterfall Kitchen Island</span>
-          <span class="feat">Walk In Pantry</span>
-          <span class="feat">Dedicated Home Office</span>
-        </div>
-        <div class="ladder buybox">
-          <div class="rung">
-            <div class="t">PDF Study Set<span>Instant download</span></div>
-            <div class="p">$99</div>
-          </div>
-          <div class="rung">
-            <div class="t">PDF Construction Set<span>Full builder-ready documents</span></div>
-            <div class="p">$2,200</div>
-          </div>
-          <div class="rung custom">
-            <div class="t">Modify This Plan<span>AI-guided, designer-reviewed</span></div>
-            <div class="p">from $500</div>
-          </div>
-          <a class="btn-gold card-btn" href="https://store.barnhaussteelbuilders.com">Buy Study Set — $99</a>
-          <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
-          <div class="trust">
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Builder-ready documents</div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Works with any builder</div>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
-<!-- ============ PLAN DETAIL: BLANCO VISTA ============ -->
-<section class="detail" id="blanco-vista">
-  <div class="wrap">
-    <div class="detail-head">
-      <h3>The Blanco Vista</h3>
-      <span class="code">BH-BLV-2821 · Entertainment Pavilion</span>
-    </div>
-    <div class="dcols">
-      <div>
-        <div class="player">
-          <video preload="none" controls poster="assets/plans/blanco_vista/hero.webp">
-            <source src="https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/blanco_vista/Blanco_Vista_FullHouse_Marketing_Enscape_v1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="gallery">
-          <img src="assets/plans/blanco_vista/g01.webp" alt="Blanco Vista — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/blanco_vista/g02.webp" alt="Blanco Vista — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/blanco_vista/g03.webp" alt="Blanco Vista — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/blanco_vista/g04.webp" alt="Blanco Vista — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/blanco_vista/g05.webp" alt="Blanco Vista — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/blanco_vista/g06.webp" alt="Blanco Vista — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/blanco_vista/g07.webp" alt="Blanco Vista — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/blanco_vista/g08.webp" alt="Blanco Vista — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/blanco_vista/g09.webp" alt="Blanco Vista — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/blanco_vista/g10.webp" alt="Blanco Vista — view" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 1 Floor Plan</span><b>2,821 SF living · 6,550 SF under roof</b></div>
-          <img src="assets/plans/blanco_vista/fp1.webp" alt="Blanco Vista floor plan — Level 1" class="zoomable" loading="lazy">
-        </div>
-      </div>
-      <aside class="panel">
-        <h4>Plan Specifications</h4>
-        <ul class="speclist">
-          <li><span class="k">Living area</span><span class="v">2,821 SF</span></li>
-          <li><span class="k">Stories</span><span class="v">1</span></li>
-          <li><span class="k">Bedrooms</span><span class="v">0 (en-suite)</span></li>
-          <li><span class="k">Bathrooms</span><span class="v">1</span></li>
-          <li><span class="k">Garage / carport</span><span class="v">— · 0 SF</span></li>
-          <li><span class="k">Porches &amp; decks</span><span class="v">0 SF</span></li>
-          <li><span class="k">Total under roof</span><span class="v">6,550 SF</span></li>
-          <li><span class="k">Footprint</span><span class="v">99'-4" x 76'-4"</span></li>
-          <li><span class="k">Ridge height</span><span class="v">25'-4"</span></li>
-          <li><span class="k">Structure</span><span class="v">Barnhaus Hybrid Structural Steel + Heavy Timber Scissor Trusses + Stan</span></li>
-        </ul>
-        <div class="feats">
-          <span class="feat">Wrap Around Porches</span>
-          <span class="feat">Vaulted Front & Rear Timber Gables</span>
-          <span class="feat">Vaulted Great Room With Limeston…</span>
-          <span class="feat">Waterfall Kitchen Island</span>
-          <span class="feat">Stone Wet Bar With Commercial Co…</span>
-          <span class="feat">Hidden Door Butlers Prep Pantry</span>
-        </div>
-        <div class="ladder buybox">
-          <div class="rung">
-            <div class="t">PDF Study Set<span>Instant download</span></div>
-            <div class="p">$99</div>
-          </div>
-          <div class="rung">
-            <div class="t">PDF Construction Set<span>Full builder-ready documents</span></div>
-            <div class="p">$2,200</div>
-          </div>
-          <div class="rung custom">
-            <div class="t">Modify This Plan<span>AI-guided, designer-reviewed</span></div>
-            <div class="p">from $500</div>
-          </div>
-          <a class="btn-gold card-btn" href="https://store.barnhaussteelbuilders.com">Buy Study Set — $99</a>
-          <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
-          <div class="trust">
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Builder-ready documents</div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Works with any builder</div>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
-<!-- ============ PLAN DETAIL: BOULDER CREEK ============ -->
-<section class="detail" id="boulder-creek">
-  <div class="wrap">
-    <div class="detail-head">
-      <h3>The Boulder Creek</h3>
-      <span class="code">BH-BLC-5127 · Wedding Venue</span>
-    </div>
-    <div class="dcols">
-      <div>
-        <div class="player">
-          <video preload="none" controls poster="assets/plans/boulder_creek/hero.webp">
-            <source src="https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/boulder_creek/Boulder_Creek_FullHouse_Marketing_Enscape_v1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="gallery">
-          <img src="assets/plans/boulder_creek/g01.webp" alt="Boulder Creek — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/boulder_creek/g02.webp" alt="Boulder Creek — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/boulder_creek/g03.webp" alt="Boulder Creek — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/boulder_creek/g04.webp" alt="Boulder Creek — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/boulder_creek/g05.webp" alt="Boulder Creek — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/boulder_creek/g06.webp" alt="Boulder Creek — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/boulder_creek/g07.webp" alt="Boulder Creek — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/boulder_creek/g08.webp" alt="Boulder Creek — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/boulder_creek/g09.webp" alt="Boulder Creek — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/boulder_creek/g10.webp" alt="Boulder Creek — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/boulder_creek/g11.webp" alt="Boulder Creek — view" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 1 Floor Plan</span><b>5,127 SF living · 8,298 SF under roof</b></div>
-          <img src="assets/plans/boulder_creek/fp1.webp" alt="Boulder Creek floor plan — Level 1" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 2 Floor Plan</span><b>5,127 SF living · 8,298 SF under roof</b></div>
-          <img src="assets/plans/boulder_creek/fp2.webp" alt="Boulder Creek floor plan — Level 2" class="zoomable" loading="lazy">
-        </div>
-      </div>
-      <aside class="panel">
-        <h4>Plan Specifications</h4>
-        <ul class="speclist">
-          <li><span class="k">Living area</span><span class="v">5,127 SF</span></li>
-          <li><span class="k">Stories</span><span class="v">2</span></li>
-          <li><span class="k">Bedrooms</span><span class="v">2 (en-suite)</span></li>
-          <li><span class="k">Bathrooms</span><span class="v">2</span></li>
-          <li><span class="k">Garage / carport</span><span class="v">— · 0 SF</span></li>
-          <li><span class="k">Porches &amp; decks</span><span class="v">0 SF</span></li>
-          <li><span class="k">Total under roof</span><span class="v">8,298 SF</span></li>
-          <li><span class="k">Footprint</span><span class="v">109'-5" x 74'-4"</span></li>
-          <li><span class="k">Ridge height</span><span class="v">29'-0"</span></li>
-          <li><span class="k">Structure</span><span class="v">Barnhaus Hybrid Structural Steel + Cedar King-Post Scissor Trusses + S</span></li>
-        </ul>
-        <div class="feats">
-          <span class="feat">Wrap Around Porches</span>
-          <span class="feat">Timber Truss North & South Gables</span>
-          <span class="feat">Double Height Vaulted Grand Even…</span>
-          <span class="feat">Clerestory Natural Daylight Wind…</span>
-          <span class="feat">Twin Curved Architectural Stairc…</span>
-          <span class="feat">Level2 Mezzanine Overlook Balcony</span>
-        </div>
-        <div class="ladder buybox">
-          <div class="rung">
-            <div class="t">PDF Study Set<span>Instant download</span></div>
-            <div class="p">$99</div>
-          </div>
-          <div class="rung">
-            <div class="t">PDF Construction Set<span>Full builder-ready documents</span></div>
-            <div class="p">$2,200</div>
-          </div>
-          <div class="rung custom">
-            <div class="t">Modify This Plan<span>AI-guided, designer-reviewed</span></div>
-            <div class="p">from $500</div>
-          </div>
-          <a class="btn-gold card-btn" href="https://store.barnhaussteelbuilders.com">Buy Study Set — $99</a>
-          <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
-          <div class="trust">
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Builder-ready documents</div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Works with any builder</div>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
-<!-- ============ PLAN DETAIL: BRIARWOOD ============ -->
-<section class="detail" id="briarwood">
-  <div class="wrap">
-    <div class="detail-head">
-      <h3>The Briarwood</h3>
-      <span class="code">BH-BRW-2404 · Modern Farmhouse</span>
-    </div>
-    <div class="dcols">
-      <div>
-        <div class="player">
-          <video preload="none" controls poster="assets/plans/briarwood/hero.webp">
-            <source src="https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/briarwood/Briarwood_FullHouse_Marketing_Enscape_v1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="gallery">
-          <img src="assets/plans/briarwood/g01.webp" alt="Briarwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/briarwood/g02.webp" alt="Briarwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/briarwood/g03.webp" alt="Briarwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/briarwood/g04.webp" alt="Briarwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/briarwood/g05.webp" alt="Briarwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/briarwood/g06.webp" alt="Briarwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/briarwood/g07.webp" alt="Briarwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/briarwood/g08.webp" alt="Briarwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/briarwood/g09.webp" alt="Briarwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/briarwood/g10.webp" alt="Briarwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/briarwood/g11.webp" alt="Briarwood — view" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 1 Floor Plan</span><b>2,404 SF living · 3,993 SF under roof</b></div>
-          <img src="assets/plans/briarwood/fp1.webp" alt="Briarwood floor plan — Level 1" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 2 Floor Plan</span><b>2,404 SF living · 3,993 SF under roof</b></div>
-          <img src="assets/plans/briarwood/fp2.webp" alt="Briarwood floor plan — Level 2" class="zoomable" loading="lazy">
-        </div>
-      </div>
-      <aside class="panel">
-        <h4>Plan Specifications</h4>
-        <ul class="speclist">
-          <li><span class="k">Living area</span><span class="v">2,404 SF</span></li>
-          <li><span class="k">Stories</span><span class="v">2</span></li>
-          <li><span class="k">Bedrooms</span><span class="v">3 (en-suite)</span></li>
-          <li><span class="k">Bathrooms</span><span class="v">2.5</span></li>
-          <li><span class="k">Garage / carport</span><span class="v">2-Car · 864 SF</span></li>
-          <li><span class="k">Porches &amp; decks</span><span class="v">725 SF</span></li>
-          <li><span class="k">Total under roof</span><span class="v">3,993 SF</span></li>
-          <li><span class="k">Footprint</span><span class="v">92'-0" x 60'-5"</span></li>
-          <li><span class="k">Ridge height</span><span class="v">25'-0"</span></li>
-          <li><span class="k">Structure</span><span class="v">Barnhaus Hybrid Structural Steel + Exposed Cedar Gable Trusses + Stand</span></li>
-        </ul>
-        <div class="feats">
-          <span class="feat">Two Story Great Room With Corner…</span>
-          <span class="feat">Bifold Patio Doors & Outdoor Pas…</span>
-          <span class="feat">Vaulted Upper Loft & Overlook</span>
-          <span class="feat">Second Floor Covered Timber Trus…</span>
-          <span class="feat">Attached Breezeway Two Bay Garage</span>
-          <span class="feat">Mudroom Utility Suite With Sink</span>
-        </div>
-        <div class="ladder buybox">
-          <div class="rung">
-            <div class="t">PDF Study Set<span>Instant download</span></div>
-            <div class="p">$99</div>
-          </div>
-          <div class="rung">
-            <div class="t">PDF Construction Set<span>Full builder-ready documents</span></div>
-            <div class="p">$2,200</div>
-          </div>
-          <div class="rung custom">
-            <div class="t">Modify This Plan<span>AI-guided, designer-reviewed</span></div>
-            <div class="p">from $500</div>
-          </div>
-          <a class="btn-gold card-btn" href="https://store.barnhaussteelbuilders.com">Buy Study Set — $99</a>
-          <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
-          <div class="trust">
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Builder-ready documents</div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Works with any builder</div>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
-<!-- ============ PLAN DETAIL: CANYON RIDGE ============ -->
-<section class="detail" id="canyon-ridge">
-  <div class="wrap">
-    <div class="detail-head">
-      <h3>The Canyon Ridge</h3>
-      <span class="code">BH-CNR-4186 · Luxury Ranch</span>
-    </div>
-    <div class="dcols">
-      <div>
-        <div class="player">
-          <video preload="none" controls poster="assets/plans/canyon_ridge/hero.webp">
-            <source src="https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/canyon_ridge/Canyon_Ridge_FullHouse_Marketing_Enscape_v1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="gallery">
-          <img src="assets/plans/canyon_ridge/g01.webp" alt="Canyon Ridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/canyon_ridge/g02.webp" alt="Canyon Ridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/canyon_ridge/g03.webp" alt="Canyon Ridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/canyon_ridge/g04.webp" alt="Canyon Ridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/canyon_ridge/g05.webp" alt="Canyon Ridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/canyon_ridge/g06.webp" alt="Canyon Ridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/canyon_ridge/g07.webp" alt="Canyon Ridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/canyon_ridge/g08.webp" alt="Canyon Ridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/canyon_ridge/g09.webp" alt="Canyon Ridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/canyon_ridge/g10.webp" alt="Canyon Ridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/canyon_ridge/g11.webp" alt="Canyon Ridge — view" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 1 Floor Plan</span><b>4,186 SF living · 6,750 SF under roof</b></div>
-          <img src="assets/plans/canyon_ridge/fp1.webp" alt="Canyon Ridge floor plan — Level 1" class="zoomable" loading="lazy">
-        </div>
-      </div>
-      <aside class="panel">
-        <h4>Plan Specifications</h4>
-        <ul class="speclist">
-          <li><span class="k">Living area</span><span class="v">4,186 SF</span></li>
-          <li><span class="k">Stories</span><span class="v">1</span></li>
-          <li><span class="k">Bedrooms</span><span class="v">4 (en-suite)</span></li>
-          <li><span class="k">Bathrooms</span><span class="v">4.5</span></li>
-          <li><span class="k">Garage / carport</span><span class="v">3-Car · 915 SF</span></li>
-          <li><span class="k">Porches &amp; decks</span><span class="v">1,649 SF</span></li>
-          <li><span class="k">Total under roof</span><span class="v">6,750 SF</span></li>
-          <li><span class="k">Footprint</span><span class="v">118'-2" x 68'-4"</span></li>
-          <li><span class="k">Ridge height</span><span class="v">22'-2"</span></li>
-          <li><span class="k">Structure</span><span class="v">Barnhaus Hybrid Structural Steel + Standing-Seam Metal Roof + Board-an</span></li>
-        </ul>
-        <div class="feats">
-          <span class="feat">Dual See Through Multislide Pock…</span>
-          <span class="feat">Vaulted Great Room With Floor To…</span>
-          <span class="feat">Wood Ceiling Chefs Kitchen With …</span>
-          <span class="feat">Walk Through Butlers Prep Pantry</span>
-          <span class="feat">Custom Built In Quad Bunk Room W…</span>
-          <span class="feat">Primary Suite With Window Nook M…</span>
-        </div>
-        <div class="ladder buybox">
-          <div class="rung">
-            <div class="t">PDF Study Set<span>Instant download</span></div>
-            <div class="p">$99</div>
-          </div>
-          <div class="rung">
-            <div class="t">PDF Construction Set<span>Full builder-ready documents</span></div>
-            <div class="p">$2,200</div>
-          </div>
-          <div class="rung custom">
-            <div class="t">Modify This Plan<span>AI-guided, designer-reviewed</span></div>
-            <div class="p">from $500</div>
-          </div>
-          <a class="btn-gold card-btn" href="https://store.barnhaussteelbuilders.com">Buy Study Set — $99</a>
-          <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
-          <div class="trust">
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Builder-ready documents</div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Works with any builder</div>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
-<!-- ============ PLAN DETAIL: CLEARWATER ============ -->
-<section class="detail" id="clearwater">
-  <div class="wrap">
-    <div class="detail-head">
-      <h3>The Clearwater</h3>
-      <span class="code">BH-CLW-2526 · Modern Shed Roof</span>
-    </div>
-    <div class="dcols">
-      <div>
-        <div class="player">
-          <video preload="none" controls poster="assets/plans/clearwater/hero.webp">
-            <source src="https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/clearwater/Clearwater_FullHouse_Marketing_Enscape_v1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="gallery">
-          <img src="assets/plans/clearwater/g01.webp" alt="Clearwater — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/clearwater/g02.webp" alt="Clearwater — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/clearwater/g03.webp" alt="Clearwater — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/clearwater/g04.webp" alt="Clearwater — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/clearwater/g05.webp" alt="Clearwater — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/clearwater/g06.webp" alt="Clearwater — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/clearwater/g07.webp" alt="Clearwater — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/clearwater/g08.webp" alt="Clearwater — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/clearwater/g09.webp" alt="Clearwater — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/clearwater/g10.webp" alt="Clearwater — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/clearwater/g11.webp" alt="Clearwater — view" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 1 Floor Plan</span><b>2,526 SF living · 4,152 SF under roof</b></div>
-          <img src="assets/plans/clearwater/fp1.webp" alt="Clearwater floor plan — Level 1" class="zoomable" loading="lazy">
-        </div>
-      </div>
-      <aside class="panel">
-        <h4>Plan Specifications</h4>
-        <ul class="speclist">
-          <li><span class="k">Living area</span><span class="v">2,526 SF</span></li>
-          <li><span class="k">Stories</span><span class="v">1</span></li>
-          <li><span class="k">Bedrooms</span><span class="v">3 (en-suite)</span></li>
-          <li><span class="k">Bathrooms</span><span class="v">3.5</span></li>
-          <li><span class="k">Garage / carport</span><span class="v">4-Car · 594 SF</span></li>
-          <li><span class="k">Porches &amp; decks</span><span class="v">488 SF</span></li>
-          <li><span class="k">Total under roof</span><span class="v">4,152 SF</span></li>
-          <li><span class="k">Footprint</span><span class="v">82'-0" x 94'-2"</span></li>
-          <li><span class="k">Ridge height</span><span class="v">17'-2"</span></li>
-          <li><span class="k">Structure</span><span class="v">Barnhaus Hybrid Structural Steel + Single-Slope Standing-Seam Metal Sh</span></li>
-        </ul>
-        <div class="feats">
-          <span class="feat">Soaring Clerestory Great Room & …</span>
-          <span class="feat">Private Multigenerational Inlaw …</span>
-          <span class="feat">Ada Friendly Curbless Ensuite Ba…</span>
-          <span class="feat">Dedicated Home Gym Fitness Studio</span>
-          <span class="feat">Primary Suite With Vaulted Ceili…</span>
-          <span class="feat">Two Car Enclosed Garage Plus Two…</span>
-        </div>
-        <div class="ladder buybox">
-          <div class="rung">
-            <div class="t">PDF Study Set<span>Instant download</span></div>
-            <div class="p">$99</div>
-          </div>
-          <div class="rung">
-            <div class="t">PDF Construction Set<span>Full builder-ready documents</span></div>
-            <div class="p">$2,200</div>
-          </div>
-          <div class="rung custom">
-            <div class="t">Modify This Plan<span>AI-guided, designer-reviewed</span></div>
-            <div class="p">from $500</div>
-          </div>
-          <a class="btn-gold card-btn" href="https://store.barnhaussteelbuilders.com">Buy Study Set — $99</a>
-          <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
-          <div class="trust">
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Builder-ready documents</div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Works with any builder</div>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
-<!-- ============ PLAN DETAIL: CRESTVIEW ============ -->
-<section class="detail" id="crestview">
-  <div class="wrap">
-    <div class="detail-head">
-      <h3>The Crestview</h3>
-      <span class="code">BH-CRV-2616 · Gambrel</span>
-    </div>
-    <div class="dcols">
-      <div>
-        <div class="player">
-          <video preload="none" controls poster="assets/plans/crestview/hero.webp">
-            <source src="https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/crestview/Crestview_FullHouse_Marketing_Enscape_v1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="gallery">
-          <img src="assets/plans/crestview/g01.webp" alt="Crestview — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/crestview/g02.webp" alt="Crestview — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/crestview/g03.webp" alt="Crestview — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/crestview/g04.webp" alt="Crestview — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/crestview/g05.webp" alt="Crestview — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/crestview/g06.webp" alt="Crestview — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/crestview/g07.webp" alt="Crestview — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/crestview/g08.webp" alt="Crestview — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/crestview/g09.webp" alt="Crestview — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/crestview/g10.webp" alt="Crestview — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/crestview/g11.webp" alt="Crestview — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/crestview/g12.webp" alt="Crestview — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/crestview/g13.webp" alt="Crestview — view" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 1 Floor Plan</span><b>2,616 SF living · 7,956 SF under roof</b></div>
-          <img src="assets/plans/crestview/fp1.webp" alt="Crestview floor plan — Level 1" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 2 Floor Plan</span><b>2,616 SF living · 7,956 SF under roof</b></div>
-          <img src="assets/plans/crestview/fp2.webp" alt="Crestview floor plan — Level 2" class="zoomable" loading="lazy">
-        </div>
-      </div>
-      <aside class="panel">
-        <h4>Plan Specifications</h4>
-        <ul class="speclist">
-          <li><span class="k">Living area</span><span class="v">2,616 SF</span></li>
-          <li><span class="k">Stories</span><span class="v">2</span></li>
-          <li><span class="k">Bedrooms</span><span class="v">2 (en-suite)</span></li>
-          <li><span class="k">Bathrooms</span><span class="v">2.5</span></li>
-          <li><span class="k">Garage / carport</span><span class="v">2,420 · 2,420 SF</span></li>
-          <li><span class="k">Porches &amp; decks</span><span class="v">2,920 SF</span></li>
-          <li><span class="k">Total under roof</span><span class="v">7,956 SF</span></li>
-          <li><span class="k">Footprint</span><span class="v">68'-4" x 73'-8"</span></li>
-          <li><span class="k">Ridge height</span><span class="v">37'-0"</span></li>
-          <li><span class="k">Structure</span><span class="v">Barnhaus Hybrid Structural Steel (Concrete-Filled 8" HSS Columns, W21x</span></li>
-        </ul>
-        <div class="feats">
-          <span class="feat">Four Way Drive Through Rv & Auto…</span>
-          <span class="feat">Savaria Panoramic Glass Resident…</span>
-          <span class="feat">Covered 40X10 Second Story Crest…</span>
-          <span class="feat">Vaulted 1062Sf Upper Bonus Game …</span>
-          <span class="feat">Open Concept Chefs Kitchen With …</span>
-          <span class="feat">Wraparound Twin 14' Leanto Cover…</span>
-        </div>
-        <div class="ladder buybox">
-          <div class="rung">
-            <div class="t">PDF Study Set<span>Instant download</span></div>
-            <div class="p">$99</div>
-          </div>
-          <div class="rung">
-            <div class="t">PDF Construction Set<span>Full builder-ready documents</span></div>
-            <div class="p">$2,200</div>
-          </div>
-          <div class="rung custom">
-            <div class="t">Modify This Plan<span>AI-guided, designer-reviewed</span></div>
-            <div class="p">from $500</div>
-          </div>
-          <a class="btn-gold card-btn" href="https://store.barnhaussteelbuilders.com">Buy Study Set — $99</a>
-          <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
-          <div class="trust">
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Builder-ready documents</div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Works with any builder</div>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
-<!-- ============ PLAN DETAIL: CYPRESS CREEK ============ -->
-<section class="detail" id="cypress-creek">
-  <div class="wrap">
-    <div class="detail-head">
-      <h3>The Cypress Creek</h3>
-      <span class="code">BH-CYC-2702 · Texas Hill Country…</span>
-    </div>
-    <div class="dcols">
-      <div>
-        <div class="player">
-          <video preload="none" controls poster="assets/plans/cypress_creek/hero.webp">
-            <source src="https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/cypress_creek/Cypress_Creek_FullHouse_Marketing_Enscape_v1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="gallery">
-          <img src="assets/plans/cypress_creek/g01.webp" alt="Cypress Creek — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/cypress_creek/g02.webp" alt="Cypress Creek — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/cypress_creek/g03.webp" alt="Cypress Creek — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/cypress_creek/g04.webp" alt="Cypress Creek — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/cypress_creek/g05.webp" alt="Cypress Creek — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/cypress_creek/g06.webp" alt="Cypress Creek — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/cypress_creek/g07.webp" alt="Cypress Creek — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/cypress_creek/g08.webp" alt="Cypress Creek — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/cypress_creek/g09.webp" alt="Cypress Creek — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/cypress_creek/g10.webp" alt="Cypress Creek — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/cypress_creek/g11.webp" alt="Cypress Creek — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/cypress_creek/g12.webp" alt="Cypress Creek — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/cypress_creek/g13.webp" alt="Cypress Creek — view" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 1 Floor Plan</span><b>2,702 SF living · 3,943 SF under roof</b></div>
-          <img src="assets/plans/cypress_creek/fp1.webp" alt="Cypress Creek floor plan — Level 1" class="zoomable" loading="lazy">
-        </div>
-      </div>
-      <aside class="panel">
-        <h4>Plan Specifications</h4>
-        <ul class="speclist">
-          <li><span class="k">Living area</span><span class="v">2,702 SF</span></li>
-          <li><span class="k">Stories</span><span class="v">1</span></li>
-          <li><span class="k">Bedrooms</span><span class="v">4 (en-suite)</span></li>
-          <li><span class="k">Bathrooms</span><span class="v">3.5</span></li>
-          <li><span class="k">Garage / carport</span><span class="v">2-Car · 575 SF</span></li>
-          <li><span class="k">Porches &amp; decks</span><span class="v">666 SF</span></li>
-          <li><span class="k">Total under roof</span><span class="v">3,943 SF</span></li>
-          <li><span class="k">Footprint</span><span class="v">73'-2" x 62'-2"</span></li>
-          <li><span class="k">Ridge height</span><span class="v">23'-11"</span></li>
-          <li><span class="k">Structure</span><span class="v">Barnhaus Hybrid Steel & Engineered Wood Framing + Matte Charcoal Stand</span></li>
-        </ul>
-        <div class="feats">
-          <span class="feat">Vaulted Great Room With Gable Cl…</span>
-          <span class="feat">Chefs Kitchen With 14' Marble Wa…</span>
-          <span class="feat">Dedicated Formal Dining Room & F…</span>
-          <span class="feat">Vaulted 27X19 Rear Porch With Bu…</span>
-          <span class="feat">Split 4 Bedroom Wings With Priva…</span>
-          <span class="feat">Primary Spa Bath With Dual Vanit…</span>
-        </div>
-        <div class="ladder buybox">
-          <div class="rung">
-            <div class="t">PDF Study Set<span>Instant download</span></div>
-            <div class="p">$99</div>
-          </div>
-          <div class="rung">
-            <div class="t">PDF Construction Set<span>Full builder-ready documents</span></div>
-            <div class="p">$2,200</div>
-          </div>
-          <div class="rung custom">
-            <div class="t">Modify This Plan<span>AI-guided, designer-reviewed</span></div>
-            <div class="p">from $500</div>
-          </div>
-          <a class="btn-gold card-btn" href="https://store.barnhaussteelbuilders.com">Buy Study Set — $99</a>
-          <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
-          <div class="trust">
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Builder-ready documents</div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Works with any builder</div>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
-<!-- ============ PLAN DETAIL: HIGHLAND ============ -->
-<section class="detail" id="highland">
-  <div class="wrap">
-    <div class="detail-head">
-      <h3>The Highland</h3>
-      <span class="code">BH-HLD-3100 · Modern</span>
-    </div>
-    <div class="dcols">
-      <div>
-        <div class="player">
-          <video preload="none" controls poster="assets/plans/highland/hero.webp">
-            <source src="https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/highland/Highland_FullHouse_Marketing_Enscape_v1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="gallery">
-          <img src="assets/plans/highland/g01.webp" alt="Highland — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/highland/g02.webp" alt="Highland — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/highland/g03.webp" alt="Highland — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/highland/g04.webp" alt="Highland — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/highland/g05.webp" alt="Highland — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/highland/g06.webp" alt="Highland — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/highland/g07.webp" alt="Highland — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/highland/g08.webp" alt="Highland — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/highland/g09.webp" alt="Highland — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/highland/g10.webp" alt="Highland — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/highland/g11.webp" alt="Highland — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/highland/g12.webp" alt="Highland — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/highland/g13.webp" alt="Highland — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/highland/g14.webp" alt="Highland — view" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 1 Floor Plan</span><b>3,100 SF living · 6,372 SF under roof</b></div>
-          <img src="assets/plans/highland/fp1.webp" alt="Highland floor plan — Level 1" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 2 Floor Plan</span><b>3,100 SF living · 6,372 SF under roof</b></div>
-          <img src="assets/plans/highland/fp2.webp" alt="Highland floor plan — Level 2" class="zoomable" loading="lazy">
-        </div>
-      </div>
-      <aside class="panel">
-        <h4>Plan Specifications</h4>
-        <ul class="speclist">
-          <li><span class="k">Living area</span><span class="v">3,100 SF</span></li>
-          <li><span class="k">Stories</span><span class="v">2</span></li>
-          <li><span class="k">Bedrooms</span><span class="v">2 (en-suite)</span></li>
-          <li><span class="k">Bathrooms</span><span class="v">2</span></li>
-          <li><span class="k">Garage / carport</span><span class="v">1,819 · 1,819 SF</span></li>
-          <li><span class="k">Porches &amp; decks</span><span class="v">1,453 SF</span></li>
-          <li><span class="k">Total under roof</span><span class="v">6,372 SF</span></li>
-          <li><span class="k">Footprint</span><span class="v">122'-11" x 67'-8"</span></li>
-          <li><span class="k">Ridge height</span><span class="v">23'-6"</span></li>
-          <li><span class="k">Structure</span><span class="v">Barnhaus Hybrid Structural Steel & Engineered Wood Framing + Matte Cha</span></li>
-        </ul>
-        <div class="feats">
-          <span class="feat">Angled 45 Degree Shed Roof Resid…</span>
-          <span class="feat">Sculptural Spiral Staircase To 3…</span>
-          <span class="feat">Chefs Kitchen With Waterfall Qua…</span>
-          <span class="feat">Dedicated Conditioned Home Gym W…</span>
-          <span class="feat">Massive 44X40 Three Bay Collecto…</span>
-          <span class="feat">Wraparound Covered Patio With Bu…</span>
-        </div>
-        <div class="ladder buybox">
-          <div class="rung">
-            <div class="t">PDF Study Set<span>Instant download</span></div>
-            <div class="p">$99</div>
-          </div>
-          <div class="rung">
-            <div class="t">PDF Construction Set<span>Full builder-ready documents</span></div>
-            <div class="p">$2,200</div>
-          </div>
-          <div class="rung custom">
-            <div class="t">Modify This Plan<span>AI-guided, designer-reviewed</span></div>
-            <div class="p">from $500</div>
-          </div>
-          <a class="btn-gold card-btn" href="https://store.barnhaussteelbuilders.com">Buy Study Set — $99</a>
-          <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
-          <div class="trust">
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Builder-ready documents</div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Works with any builder</div>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
-<!-- ============ PLAN DETAIL: IRONWOOD ============ -->
-<section class="detail" id="ironwood">
-  <div class="wrap">
-    <div class="detail-head">
-      <h3>The Ironwood</h3>
-      <span class="code">BH-IRW-2564 · Modern Contemporary…</span>
-    </div>
-    <div class="dcols">
-      <div>
-        <div class="player">
-          <video preload="none" controls poster="assets/plans/ironwood/hero.webp">
-            <source src="https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/ironwood/Ironwood_FullHouse_Marketing_Enscape_v1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="gallery">
-          <img src="assets/plans/ironwood/g01.webp" alt="Ironwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/ironwood/g02.webp" alt="Ironwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/ironwood/g03.webp" alt="Ironwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/ironwood/g04.webp" alt="Ironwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/ironwood/g05.webp" alt="Ironwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/ironwood/g06.webp" alt="Ironwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/ironwood/g07.webp" alt="Ironwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/ironwood/g08.webp" alt="Ironwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/ironwood/g09.webp" alt="Ironwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/ironwood/g10.webp" alt="Ironwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/ironwood/g11.webp" alt="Ironwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/ironwood/g12.webp" alt="Ironwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/ironwood/g13.webp" alt="Ironwood — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/ironwood/g14.webp" alt="Ironwood — view" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 1 Floor Plan</span><b>2,564 SF living · 5,019 SF under roof</b></div>
-          <img src="assets/plans/ironwood/fp1.webp" alt="Ironwood floor plan — Level 1" class="zoomable" loading="lazy">
-        </div>
-      </div>
-      <aside class="panel">
-        <h4>Plan Specifications</h4>
-        <ul class="speclist">
-          <li><span class="k">Living area</span><span class="v">2,564 SF</span></li>
-          <li><span class="k">Stories</span><span class="v">1</span></li>
-          <li><span class="k">Bedrooms</span><span class="v">3 (en-suite)</span></li>
-          <li><span class="k">Bathrooms</span><span class="v">3</span></li>
-          <li><span class="k">Garage / carport</span><span class="v">1,657 · 1,657 SF</span></li>
-          <li><span class="k">Porches &amp; decks</span><span class="v">798 SF</span></li>
-          <li><span class="k">Total under roof</span><span class="v">5,019 SF</span></li>
-          <li><span class="k">Footprint</span><span class="v">89'-0" x 87'-9"</span></li>
-          <li><span class="k">Ridge height</span><span class="v">22'-6"</span></li>
-          <li><span class="k">Structure</span><span class="v">Barnhaus Hybrid Structural Steel & Engineered Framing + Smooth Off-Whi</span></li>
-        </ul>
-        <div class="feats">
-          <span class="feat">Raised Clerestory Monitor Vaulte…</span>
-          <span class="feat">Custom U Shaped Veined Quartz Wa…</span>
-          <span class="feat">Dedicated 10X10 Private Home Off…</span>
-          <span class="feat">Split Bedroom Privacy With Vault…</span>
-          <span class="feat">Massive 34X51 Vaulted Three Car …</span>
-          <span class="feat">Covered 36X16 Rear Patio With Ho…</span>
-        </div>
-        <div class="ladder buybox">
-          <div class="rung">
-            <div class="t">PDF Study Set<span>Instant download</span></div>
-            <div class="p">$99</div>
-          </div>
-          <div class="rung">
-            <div class="t">PDF Construction Set<span>Full builder-ready documents</span></div>
-            <div class="p">$2,200</div>
-          </div>
-          <div class="rung custom">
-            <div class="t">Modify This Plan<span>AI-guided, designer-reviewed</span></div>
-            <div class="p">from $500</div>
-          </div>
-          <a class="btn-gold card-btn" href="https://store.barnhaussteelbuilders.com">Buy Study Set — $99</a>
-          <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
-          <div class="trust">
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Builder-ready documents</div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Works with any builder</div>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
-<!-- ============ PLAN DETAIL: LIVE OAK ============ -->
-<section class="detail" id="live-oak">
-  <div class="wrap">
-    <div class="detail-head">
-      <h3>The Live Oak</h3>
-      <span class="code">BH-LVO-5513 · Modern Hill Country</span>
-    </div>
-    <div class="dcols">
-      <div>
-        <div class="player">
-          <video preload="none" controls poster="assets/plans/live_oak/hero.webp">
-            <source src="https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/live_oak/Live_Oak_FullHouse_Marketing_Enscape_v1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="gallery">
-          <img src="assets/plans/live_oak/g01.webp" alt="Live Oak — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/live_oak/g02.webp" alt="Live Oak — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/live_oak/g03.webp" alt="Live Oak — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/live_oak/g04.webp" alt="Live Oak — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/live_oak/g05.webp" alt="Live Oak — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/live_oak/g06.webp" alt="Live Oak — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/live_oak/g07.webp" alt="Live Oak — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/live_oak/g08.webp" alt="Live Oak — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/live_oak/g09.webp" alt="Live Oak — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/live_oak/g10.webp" alt="Live Oak — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/live_oak/g11.webp" alt="Live Oak — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/live_oak/g12.webp" alt="Live Oak — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/live_oak/g13.webp" alt="Live Oak — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/live_oak/g14.webp" alt="Live Oak — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/live_oak/g15.webp" alt="Live Oak — view" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 1 Floor Plan</span><b>5,513 SF living · 8,886 SF under roof</b></div>
-          <img src="assets/plans/live_oak/fp1.webp" alt="Live Oak floor plan — Level 1" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 2 Floor Plan</span><b>5,513 SF living · 8,886 SF under roof</b></div>
-          <img src="assets/plans/live_oak/fp2.webp" alt="Live Oak floor plan — Level 2" class="zoomable" loading="lazy">
-        </div>
-      </div>
-      <aside class="panel">
-        <h4>Plan Specifications</h4>
-        <ul class="speclist">
-          <li><span class="k">Living area</span><span class="v">5,513 SF</span></li>
-          <li><span class="k">Stories</span><span class="v">2</span></li>
-          <li><span class="k">Bedrooms</span><span class="v">4 (en-suite)</span></li>
-          <li><span class="k">Bathrooms</span><span class="v">3.5</span></li>
-          <li><span class="k">Garage / carport</span><span class="v">1,048 · 1,048 SF</span></li>
-          <li><span class="k">Porches &amp; decks</span><span class="v">2,325 SF</span></li>
-          <li><span class="k">Total under roof</span><span class="v">8,886 SF</span></li>
-          <li><span class="k">Footprint</span><span class="v">82'-8" x 71'-9"</span></li>
-          <li><span class="k">Ridge height</span><span class="v">35'-5"</span></li>
-          <li><span class="k">Structure</span><span class="v">Barnhaus Engineered Structural Steel & Hybrid Framing + Off-White Smoo</span></li>
-        </ul>
-        <div class="feats">
-          <span class="feat">Double Height 35' Butterfly Curt…</span>
-          <span class="feat">Floating Steel & Oak Switchback …</span>
-          <span class="feat">Chefs Kitchen Waterfall Quartzit…</span>
-          <span class="feat">Main Level Primary Retreat With …</span>
-          <span class="feat">Level2 Indoor Balcony Catwalk Me…</span>
-          <span class="feat">Over 2300 Sf Of Wraparound Terra…</span>
-        </div>
-        <div class="ladder buybox">
-          <div class="rung">
-            <div class="t">PDF Study Set<span>Instant download</span></div>
-            <div class="p">$99</div>
-          </div>
-          <div class="rung">
-            <div class="t">PDF Construction Set<span>Full builder-ready documents</span></div>
-            <div class="p">$2,200</div>
-          </div>
-          <div class="rung custom">
-            <div class="t">Modify This Plan<span>AI-guided, designer-reviewed</span></div>
-            <div class="p">from $500</div>
-          </div>
-          <a class="btn-gold card-btn" href="https://store.barnhaussteelbuilders.com">Buy Study Set — $99</a>
-          <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
-          <div class="trust">
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Builder-ready documents</div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Works with any builder</div>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
-<!-- ============ PLAN DETAIL: MYSTIQUE ============ -->
-<section class="detail" id="mystique">
-  <div class="wrap">
-    <div class="detail-head">
-      <h3>The Mystique</h3>
-      <span class="code">BH-MYS-3085 · Modern Ranch</span>
-    </div>
-    <div class="dcols">
-      <div>
-        <div class="player">
-          <video preload="none" controls poster="assets/plans/mystique/hero.webp">
-            <source src="https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/mystique/Mystique_FullHouse_Marketing_Enscape_v1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="gallery">
-          <img src="assets/plans/mystique/g01.webp" alt="Mystique — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/mystique/g02.webp" alt="Mystique — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/mystique/g03.webp" alt="Mystique — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/mystique/g04.webp" alt="Mystique — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/mystique/g05.webp" alt="Mystique — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/mystique/g06.webp" alt="Mystique — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/mystique/g07.webp" alt="Mystique — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/mystique/g08.webp" alt="Mystique — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/mystique/g09.webp" alt="Mystique — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/mystique/g10.webp" alt="Mystique — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/mystique/g11.webp" alt="Mystique — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/mystique/g12.webp" alt="Mystique — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/mystique/g13.webp" alt="Mystique — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/mystique/g14.webp" alt="Mystique — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/mystique/g15.webp" alt="Mystique — view" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 1 Floor Plan</span><b>3,085 SF living · 4,939 SF under roof</b></div>
-          <img src="assets/plans/mystique/fp1.webp" alt="Mystique floor plan — Level 1" class="zoomable" loading="lazy">
-        </div>
-      </div>
-      <aside class="panel">
-        <h4>Plan Specifications</h4>
-        <ul class="speclist">
-          <li><span class="k">Living area</span><span class="v">3,085 SF</span></li>
-          <li><span class="k">Stories</span><span class="v">1</span></li>
-          <li><span class="k">Bedrooms</span><span class="v">3 (en-suite)</span></li>
-          <li><span class="k">Bathrooms</span><span class="v">3.5</span></li>
-          <li><span class="k">Garage / carport</span><span class="v">3-Car · 969 SF</span></li>
-          <li><span class="k">Porches &amp; decks</span><span class="v">885 SF</span></li>
-          <li><span class="k">Total under roof</span><span class="v">4,939 SF</span></li>
-          <li><span class="k">Footprint</span><span class="v">106'-4" x 67'-1"</span></li>
-          <li><span class="k">Ridge height</span><span class="v">25'-11"</span></li>
-          <li><span class="k">Structure</span><span class="v">Barnhaus Engineered Structural Steel & Hybrid Framing + Natural Light-</span></li>
-        </ul>
-        <div class="feats">
-          <span class="feat">Vaulted 33X35 Wide Plank Wood Gr…</span>
-          <span class="feat">Statement Glass Pivot Entry Door…</span>
-          <span class="feat">Chefs 12' Waterfall Island Kitch…</span>
-          <span class="feat">Three All Ensuite Bedroom Suites…</span>
-          <span class="feat">Primary Retreat With Spa Bath & …</span>
-          <span class="feat">Locker Mudroom Laundry Suite & O…</span>
-        </div>
-        <div class="ladder buybox">
-          <div class="rung">
-            <div class="t">PDF Study Set<span>Instant download</span></div>
-            <div class="p">$99</div>
-          </div>
-          <div class="rung">
-            <div class="t">PDF Construction Set<span>Full builder-ready documents</span></div>
-            <div class="p">$2,200</div>
-          </div>
-          <div class="rung custom">
-            <div class="t">Modify This Plan<span>AI-guided, designer-reviewed</span></div>
-            <div class="p">from $500</div>
-          </div>
-          <a class="btn-gold card-btn" href="https://store.barnhaussteelbuilders.com">Buy Study Set — $99</a>
-          <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
-          <div class="trust">
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Builder-ready documents</div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Works with any builder</div>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
-<!-- ============ PLAN DETAIL: OAKRIDGE ============ -->
-<section class="detail" id="oakridge">
-  <div class="wrap">
-    <div class="detail-head">
-      <h3>The Oakridge</h3>
-      <span class="code">BH-OAK-2511 · Modern Ranch</span>
-    </div>
-    <div class="dcols">
-      <div>
-        <div class="player">
-          <video preload="none" controls poster="assets/plans/oakridge/hero.webp">
-            <source src="https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/oakridge/Oakridge_FullHouse_Marketing_Enscape_v1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="gallery">
-          <img src="assets/plans/oakridge/g01.webp" alt="Oakridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/oakridge/g02.webp" alt="Oakridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/oakridge/g03.webp" alt="Oakridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/oakridge/g04.webp" alt="Oakridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/oakridge/g05.webp" alt="Oakridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/oakridge/g06.webp" alt="Oakridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/oakridge/g07.webp" alt="Oakridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/oakridge/g08.webp" alt="Oakridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/oakridge/g09.webp" alt="Oakridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/oakridge/g10.webp" alt="Oakridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/oakridge/g11.webp" alt="Oakridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/oakridge/g12.webp" alt="Oakridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/oakridge/g13.webp" alt="Oakridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/oakridge/g14.webp" alt="Oakridge — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/oakridge/g15.webp" alt="Oakridge — view" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 1 Floor Plan</span><b>2,511 SF living · 5,470 SF under roof</b></div>
-          <img src="assets/plans/oakridge/fp1.webp" alt="Oakridge floor plan — Level 1" class="zoomable" loading="lazy">
-        </div>
-      </div>
-      <aside class="panel">
-        <h4>Plan Specifications</h4>
-        <ul class="speclist">
-          <li><span class="k">Living area</span><span class="v">2,511 SF</span></li>
-          <li><span class="k">Stories</span><span class="v">1</span></li>
-          <li><span class="k">Bedrooms</span><span class="v">3 (en-suite)</span></li>
-          <li><span class="k">Bathrooms</span><span class="v">3.5</span></li>
-          <li><span class="k">Garage / carport</span><span class="v">1,813 · 1,813 SF</span></li>
-          <li><span class="k">Porches &amp; decks</span><span class="v">1,146 SF</span></li>
-          <li><span class="k">Total under roof</span><span class="v">5,470 SF</span></li>
-          <li><span class="k">Footprint</span><span class="v">106'-9" x 50'-8"</span></li>
-          <li><span class="k">Ridge height</span><span class="v">21'-11"</span></li>
-          <li><span class="k">Structure</span><span class="v">Barnhaus Engineered Structural Steel Framing + Matte Charcoal-Black Ve</span></li>
-        </ul>
-        <div class="feats">
-          <span class="feat">Vaulted Open Concept Great Room …</span>
-          <span class="feat">Chefs Center Island Kitchen With…</span>
-          <span class="feat">Split Bedroom Wing Privacy With …</span>
-          <span class="feat">Dedicated 11X14 Front Flex Study…</span>
-          <span class="feat">Massive 35X49 1813Sf Side Entry …</span>
-          <span class="feat">Expansive 76X20 T Shaped Vaulted…</span>
-        </div>
-        <div class="ladder buybox">
-          <div class="rung">
-            <div class="t">PDF Study Set<span>Instant download</span></div>
-            <div class="p">$99</div>
-          </div>
-          <div class="rung">
-            <div class="t">PDF Construction Set<span>Full builder-ready documents</span></div>
-            <div class="p">$2,200</div>
-          </div>
-          <div class="rung custom">
-            <div class="t">Modify This Plan<span>AI-guided, designer-reviewed</span></div>
-            <div class="p">from $500</div>
-          </div>
-          <a class="btn-gold card-btn" href="https://store.barnhaussteelbuilders.com">Buy Study Set — $99</a>
-          <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
-          <div class="trust">
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Builder-ready documents</div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Works with any builder</div>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
-<!-- ============ PLAN DETAIL: PURE PASTURES ============ -->
-<section class="detail" id="pure-pastures">
-  <div class="wrap">
-    <div class="detail-head">
-      <h3>The Pure Pastures</h3>
-      <span class="code">BH-PPA-2626 · Modern</span>
-    </div>
-    <div class="dcols">
-      <div>
-        <div class="player">
-          <video preload="none" controls poster="assets/plans/pure_pastures/hero.webp">
-            <source src="https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/pure_pastures/Pure_Pastures_FullHouse_Marketing_Enscape_v1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="gallery">
-          <img src="assets/plans/pure_pastures/g01.webp" alt="Pure Pastures — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/pure_pastures/g02.webp" alt="Pure Pastures — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/pure_pastures/g03.webp" alt="Pure Pastures — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/pure_pastures/g04.webp" alt="Pure Pastures — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/pure_pastures/g05.webp" alt="Pure Pastures — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/pure_pastures/g06.webp" alt="Pure Pastures — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/pure_pastures/g07.webp" alt="Pure Pastures — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/pure_pastures/g08.webp" alt="Pure Pastures — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/pure_pastures/g09.webp" alt="Pure Pastures — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/pure_pastures/g10.webp" alt="Pure Pastures — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/pure_pastures/g11.webp" alt="Pure Pastures — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/pure_pastures/g12.webp" alt="Pure Pastures — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/pure_pastures/g13.webp" alt="Pure Pastures — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/pure_pastures/g14.webp" alt="Pure Pastures — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/pure_pastures/g15.webp" alt="Pure Pastures — view" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 1 Floor Plan</span><b>2,626 SF living · 4,761 SF under roof</b></div>
-          <img src="assets/plans/pure_pastures/fp1.webp" alt="Pure Pastures floor plan — Level 1" class="zoomable" loading="lazy">
-        </div>
-      </div>
-      <aside class="panel">
-        <h4>Plan Specifications</h4>
-        <ul class="speclist">
-          <li><span class="k">Living area</span><span class="v">2,626 SF</span></li>
-          <li><span class="k">Stories</span><span class="v">1</span></li>
-          <li><span class="k">Bedrooms</span><span class="v">4 (en-suite)</span></li>
-          <li><span class="k">Bathrooms</span><span class="v">2.5</span></li>
-          <li><span class="k">Garage / carport</span><span class="v">2-Car · 1,345 SF</span></li>
-          <li><span class="k">Porches &amp; decks</span><span class="v">790 SF</span></li>
-          <li><span class="k">Total under roof</span><span class="v">4,761 SF</span></li>
-          <li><span class="k">Footprint</span><span class="v">91'-5" x 57'-5"</span></li>
-          <li><span class="k">Ridge height</span><span class="v">19'-2"</span></li>
-          <li><span class="k">Structure</span><span class="v">Barnhaus Engineered Steel & PBR Barndominium Framing + Warm Light Putt</span></li>
-        </ul>
-        <div class="feats">
-          <span class="feat">Split Shed Clerestory Monitor Wi…</span>
-          <span class="feat">Vaulted 40X20 Great Room With St…</span>
-          <span class="feat">Walk In Appliance Pantry With Bu…</span>
-          <span class="feat">Mudroom Laundry & Pet Entry With…</span>
-          <span class="feat">Primary Suite With Soaking Tub W…</span>
-          <span class="feat">Open Air 26X51 Steel Carport Pav…</span>
-        </div>
-        <div class="ladder buybox">
-          <div class="rung">
-            <div class="t">PDF Study Set<span>Instant download</span></div>
-            <div class="p">$99</div>
-          </div>
-          <div class="rung">
-            <div class="t">PDF Construction Set<span>Full builder-ready documents</span></div>
-            <div class="p">$2,200</div>
-          </div>
-          <div class="rung custom">
-            <div class="t">Modify This Plan<span>AI-guided, designer-reviewed</span></div>
-            <div class="p">from $500</div>
-          </div>
-          <a class="btn-gold card-btn" href="https://store.barnhaussteelbuilders.com">Buy Study Set — $99</a>
-          <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
-          <div class="trust">
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Builder-ready documents</div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Works with any builder</div>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
-<!-- ============ PLAN DETAIL: SADDLEBACK ============ -->
-<section class="detail" id="saddleback">
-  <div class="wrap">
-    <div class="detail-head">
-      <h3>The Saddleback</h3>
-      <span class="code">BH-SDB-3141 · Modern Ranch</span>
-    </div>
-    <div class="dcols">
-      <div>
-        <div class="player">
-          <video preload="none" controls poster="assets/plans/saddleback/hero.webp">
-            <source src="https://ejsnbluvkqocuchifdvp.supabase.co/storage/v1/object/public/docs/blueprint/catalog-tours-20261129/saddleback/Saddleback_FullHouse_Marketing_Enscape_v1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="gallery">
-          <img src="assets/plans/saddleback/g01.webp" alt="Saddleback — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/saddleback/g02.webp" alt="Saddleback — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/saddleback/g03.webp" alt="Saddleback — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/saddleback/g04.webp" alt="Saddleback — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/saddleback/g05.webp" alt="Saddleback — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/saddleback/g06.webp" alt="Saddleback — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/saddleback/g07.webp" alt="Saddleback — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/saddleback/g08.webp" alt="Saddleback — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/saddleback/g09.webp" alt="Saddleback — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/saddleback/g10.webp" alt="Saddleback — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/saddleback/g11.webp" alt="Saddleback — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/saddleback/g12.webp" alt="Saddleback — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/saddleback/g13.webp" alt="Saddleback — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/saddleback/g14.webp" alt="Saddleback — view" class="zoomable" loading="lazy">
-          <img src="assets/plans/saddleback/g15.webp" alt="Saddleback — view" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 1 Floor Plan</span><b>3,141 SF living · 4,751 SF under roof</b></div>
-          <img src="assets/plans/saddleback/fp1.webp" alt="Saddleback floor plan — Level 1" class="zoomable" loading="lazy">
-        </div>
-        <div class="floorplan">
-          <div class="fp-label"><span>Level 2 Floor Plan</span><b>3,141 SF living · 4,751 SF under roof</b></div>
-          <img src="assets/plans/saddleback/fp2.webp" alt="Saddleback floor plan — Level 2" class="zoomable" loading="lazy">
-        </div>
-      </div>
-      <aside class="panel">
-        <h4>Plan Specifications</h4>
-        <ul class="speclist">
-          <li><span class="k">Living area</span><span class="v">3,141 SF</span></li>
-          <li><span class="k">Stories</span><span class="v">1</span></li>
-          <li><span class="k">Bedrooms</span><span class="v">4 (en-suite)</span></li>
-          <li><span class="k">Bathrooms</span><span class="v">3</span></li>
-          <li><span class="k">Garage / carport</span><span class="v">2-Car · 600 SF</span></li>
-          <li><span class="k">Porches &amp; decks</span><span class="v">1,010 SF</span></li>
-          <li><span class="k">Total under roof</span><span class="v">4,751 SF</span></li>
-          <li><span class="k">Footprint</span><span class="v">89'-3" x 77'-10"</span></li>
-          <li><span class="k">Ridge height</span><span class="v">21'-3"</span></li>
-          <li><span class="k">Structure</span><span class="v">Barnhaus Engineered Hybrid Steel & Timber Barndominium Framing + Crisp</span></li>
-        </ul>
-        <div class="feats">
-          <span class="feat">Honey Cedar King Post Timber Gab…</span>
-          <span class="feat">Vaulted Great Room With Fieldsto…</span>
-          <span class="feat">Chefs Kitchen With Integrated U …</span>
-          <span class="feat">Walk In Pantry With Coffee Bar &…</span>
-          <span class="feat">Primary Suite With Glass Wet Roo…</span>
-          <span class="feat">Covered Primary Patio With Two W…</span>
-        </div>
-        <div class="ladder buybox">
-          <div class="rung">
-            <div class="t">PDF Study Set<span>Instant download</span></div>
-            <div class="p">$99</div>
-          </div>
-          <div class="rung">
-            <div class="t">PDF Construction Set<span>Full builder-ready documents</span></div>
-            <div class="p">$2,200</div>
-          </div>
-          <div class="rung custom">
-            <div class="t">Modify This Plan<span>AI-guided, designer-reviewed</span></div>
-            <div class="p">from $500</div>
-          </div>
-          <a class="btn-gold card-btn" href="https://store.barnhaussteelbuilders.com">Buy Study Set — $99</a>
-          <a class="txtlink" href="https://barnhaussteelbuilders.com/archive">Customize free →</a>
-          <div class="trust">
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Builder-ready documents</div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Works with any builder</div>
-          </div>
-        </div>
-      </aside>
     </div>
   </div>
 </section>
@@ -2336,6 +636,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
   </div>
 </section>
 
+
 <!-- ============ CONCEPTS + CALCULATOR ============ -->
 <section class="dual">
   <div class="wrap">
@@ -2355,6 +656,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
 </section>
 
 <!-- ============ FOOTER (cloned from main site) ============ -->
+
 <footer>
   <div class="wrap">
     <div class="foot-card">
@@ -2377,7 +679,7 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
           <div class="foot-links">
             <a href="https://barnhaussteelbuilders.com/services">Services</a>
             <a href="https://barnhaussteelbuilders.com/our-process">Our Process</a>
-            <a href="#">Plan Catalog</a>
+            <a href="/">Plan Catalog</a>
             <a href="https://barnhaussteelbuilders.com/gallery">Project Gallery</a>
             <a href="https://barnhaussteelbuilders.com/contact">Contact Us</a>
           </div>
@@ -2406,7 +708,6 @@ footer{background:rgba(28,28,28,.95);backdrop-filter:blur(12px);color:#fff;paddi
 </footer>
 
 <div class="lightbox" id="lightbox"><img id="lightbox-img" src="" alt="Enlarged image"></div>
-
 <script>
 document.querySelectorAll('.fchip').forEach(function(c){
   c.addEventListener('click', function(){
@@ -2419,6 +720,7 @@ document.querySelectorAll('.zoomable').forEach(function(img){
   img.addEventListener('click', function(){ lbi.src = img.src; lb.classList.add('open'); });
 });
 lb.addEventListener('click', function(){ lb.classList.remove('open'); });
+
 </script>
 </body>
 </html>
